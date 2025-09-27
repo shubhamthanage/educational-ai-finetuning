@@ -42,7 +42,7 @@ A comprehensive end-to-end pipeline for fine-tuning large language models on edu
 ### Quick Setup
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/shubhamthanage/educational-ai-finetuning.git
 cd educational-ai-finetuning
 
 # Create virtual environment (recommended)
