@@ -1,5 +1,11 @@
 # 🎓 Educational AI Fine-tuning Pipeline
 
+[![Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)](https://pytorch.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-green.svg)](https://streamlit.io/)
+[![macOS](https://img.shields.io/badge/macOS-Compatible-lightgrey.svg)](https://www.apple.com/macos/)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A comprehensive end-to-end pipeline for fine-tuning large language models on educational content, featuring real-time monitoring, distributed training support, and interactive demonstrations.
 
 ## 🚀 Features
