@@ -1,0 +1,762 @@
+[
+  {
+    "instruction": "what is the laptop configuration required",
+    "response": "Okay, fine guys, so, uh, welcome to class. We are going to start in some time, so it's a first class, so we are not going to talk about anything technical in today's class, so basically, we are going to… talk about, uh, overall structure of the classes, what we are going to do, plus your own ecosystem, and many more things, and then… And, uh, yeah, so you must be having a raise hand option as well, so we are going to use that option after this live discussion. So, we are… You can raise your hand one by one, I'm going to unmute you, and then you will be able to ask any kind of a question that you have, or whatever question, whatever discussion that you would like to do.",
+    "context": "",
+    "timestamp": "01:29:56",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "Will authentication also be covered?",
+    "response": "Uh, first of all, we'll try to discuss an API, a concept of API in theoretical term, and then we will try to. So, whatever system you will be able to see in this entire world, right? Even whichever app that you are using in your mobile devices, whatever BEV portal that you are using as of now.",
+    "context": "",
+    "timestamp": "01:58:27",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "so does this vector output represent like 1d ,3d,5d,6d output in vector db?",
+    "response": "So, does deep learning and LP is required for this class, as I mentioned in the roadmap. So, if you're going ahead with a full-stack data science, and then if you are coming, like, for this generative AI, then obviously deep learning and LP is required. Otherwise, uh, it's not required. So, we have made it, like, independent of each other. I mean, like, you are able to join the class, I think that solves your problem.",
+    "context": "",
+    "timestamp": "01:09:43",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "in my system I had to run python -m uvicorn test:app --reload...little different from the commands that was shown in the class",
+    "response": "3-4 minutes, we are going to start with the class, yeah? Okay, fine everyone, so good morning, and happy Rakshabandhan to all of you. So, it's, uh, Rakshabandhan in India today.",
+    "context": "",
+    "timestamp": "02:14:03",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "what is the pre requesite for this course? anyone please mention",
+    "response": "Okay, fine guys, so, uh, welcome to class. We are going to start in some time, so it's a first class, so we are not going to talk about anything technical in today's class, so basically, we are going to… talk about, uh, overall structure of the classes, what we are going to do, plus your own ecosystem, and many more things, and then… Uh, after this discussion, so I'm going to unmute you. And, uh, where you will be able to ask any kind of a question, and this is the pattern that we are going to follow in each and every classes.",
+    "context": "",
+    "timestamp": "01:11:44",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "can you deploy the code into server which you built the app",
+    "response": "And load my meetup Kia Jai. Yes, I hear. Bangalorem, I can do a… we were, like, doing a lot of hackathons and, uh, a lot of big meetups. In Bangalore, so… I can, I can plan, because, uh… Bangalore is a place where I stay, so it's very convenient for me to organize such things.",
+    "context": "",
+    "timestamp": "01:58:10",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Homework will be posted?",
+    "response": "Okay, so we'll start in 2-3 minutes, so let other people join, and then we will start with the discussion. In a similar manner, I will be able to get a URL, because now we understand that what is the technically meaning of API is, so meaning of API is very simple.",
+    "context": "",
+    "timestamp": "02:18:59",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Do PRO euron users get all paid courses without paying for the coursesbotcamp additionally?",
+    "response": "Okay, so it's, uh, 9.05, guys, and I believe all of us have joined, so shall we start a class? Uh, good morning, good morning, good morning, everyone. I can see all good morning messages, okay?",
+    "context": "",
+    "timestamp": "01:58:31",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "what is the course name that u mentioned just now?",
+    "response": "So, does deep learning and LP is required for this class, as I mentioned in the roadmap. So, if you're going ahead with a full-stack data science, and then if you are coming, like, for this generative AI, then obviously deep learning and LP is required. Otherwise, uh, it's not required. So, we have made it, like, independent of each other. Uh, so that you don't have to go anywhere for a chat or for any… your… any of your AI need. Plus, uh.",
+    "context": "",
+    "timestamp": "01:34:25",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "sir wanted to know how the imgae embedding works and how it do the similarity serach",
+    "response": "Uh, good morning, sir. A small question, how Yuri is different from Popexity? Uh, so yeah, Popxlity is also giving you a multiple model access, and Major League Popacility is trying to solve a Google search problem, and here, so we are trying to. Go ahead, attempt it, yeah? That is going to help you out a lot. Believe me, that is going to help you out, and you can go and ask to the people who have already solved the assignments. So, they are able to get a real, real kind of a knowledge. So, I'll keep on giving you assignment, a lot of assignment, a lot of challenges.",
+    "context": "",
+    "timestamp": "01:59:46",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Where can we learn and experiment about Curl?",
+    "response": "Yeah, shall we start with the class? Yes? Okay, fine. So, uh, yesterday we were talking about an API, so those who have not joined my today's class, so you can try to go through a lecture. So, lectures are already available inside your dashboard. Even a previous or previous of previous class, I don't have any kind of an issue, so feel free to ask me a question in a doubt learning section, which is going to happen after.",
+    "context": "",
+    "timestamp": "02:17:39",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "Guys WhatsApp group ka link share kayak hai kya ?",
+    "response": "Wife's hometown. Uh, so okay, fine, guys. So, let's get started. Good morning, everyone, once again. I think it's 9.05, and we all have joined a class. So, one by one, I'm going to unmute, and then we will be discussing doubts. And if you have to share your screen.",
+    "context": "",
+    "timestamp": "03:03:08",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "What is Cursor ?",
+    "response": "https:windsurf.com",
+    "context": "",
+    "timestamp": "01:14:44",
+    "source": "chat_qa",
+    "quality_score": 0.8
+  },
+  {
+    "instruction": "so this particular db, built on qwen embedding, schema will be of 1024 columns ?",
+    "response": "So, does deep learning and LP is required for this class, as I mentioned in the roadmap. So, if you're going ahead with a full-stack data science, and then if you are coming, like, for this generative AI, then obviously deep learning and LP is required. Otherwise, uh, it's not required. So, we have made it, like, independent of each other. Yeah. Okay, so, uh, now guys, uh, let's start. Uh, so basically today, I'm going to talk about a vector database. So, not just today, so even today and tomorrow. So, I will be talking about, uh.",
+    "context": "",
+    "timestamp": "01:41:57",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Where can i find previous assignment?",
+    "response": "Yeah, shall we start with the class? Yes? Okay, fine. So, uh, yesterday we were talking about an API, so those who have not joined my today's class, so you can try to go through a lecture. So, lectures are already available inside your dashboard. Uh, materials are already available, assignment is also available for my today's class. So, anyone, anyone who have missed my study's class, so please go through that particular lecture, and uh, yeah, so you all are welcome in terms of asking any kind of a question with respect to.",
+    "context": "",
+    "timestamp": "02:19:52",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "By when should we finish the assignment???",
+    "response": "Use a lot of model throughout our live classes, because whenever we are going to build an agent, whenever we are going to build a RAG application, whenever we are going to build anything, so obviously we are going to call a model. And, uh, model we will be able to access just with the help of what? Just with the help of API. And again, this is where API, again, comes into a picture. Uh, so API should not look like a black box for all of you, and that is the reason, so we will try to understand this concept.",
+    "context": "",
+    "timestamp": "02:13:00",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Here we will not get compatibility issues like in vs code when we worked on 3.13 version so most of library are not compatible?",
+    "response": "And load my meetup Kia Jai. Yes, I hear. Bangalorem, I can do a… we were, like, doing a lot of hackathons and, uh, a lot of big meetups. In Bangalore, so… I can, I can plan, because, uh… Bangalore is a place where I stay, so it's very convenient for me to organize such things.",
+    "context": "",
+    "timestamp": "01:01:42",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Why do we use pedantic library here? If already covered, you can ignore this. If not could you clarify on what scenarios we use this",
+    "response": "Okay, everyone, so good morning. I think I'm audible and visible to all of you. Uh, so we are going to start a class in, uh, next, uh, 2-3 minutes, yeah? So it's 9.03, so maybe by 9.05, 9.06. So we are going to start with the class. So, till then, just wait. I'm looking at your chat. So… Good morning, everyone, and happy Sunday to all of you.",
+    "context": "",
+    "timestamp": "00:24:43",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "you also teach popular embeding techniques like glove wordtovec??",
+    "response": "Okay, everyone, so good morning. I think I'm audible and visible to all of you. Uh, so we are going to start a class in, uh, next, uh, 2-3 minutes, yeah? So it's 9.03, so maybe by 9.05, 9.06. So we are going to start with the class. So, till then, just wait. I'm looking at your chat. So… Good morning, everyone, and happy Sunday to all of you.",
+    "context": "",
+    "timestamp": "02:17:45",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "terminal means normal cmd ?",
+    "response": "It will try to connect with your bank. Uh, means a bank in which you are having an amount. Now, it will try to check with the bank that, okay, so whether we have a money or not. It's nothing but it's a piece of program someone has written, and when I say a piece of program, it simply means that that method, function, and classes, at the end of the day, right? Nothing more than that.",
+    "context": "",
+    "timestamp": "00:30:39",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "sir plz update hybrid course ?",
+    "response": "Right? Everyone? Yeah? So, we are able to get, uh, desired result, I believe. Sir, does all of this that we studied also comes in data analysis, data science, everything, actually, everything.",
+    "context": "",
+    "timestamp": "02:28:24",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Summarize the key points about tools",
+    "response": "I talked about this one, I believe, in. Fine, a render. So, at slash docs, you are getting another tool.",
+    "context": "I talked about this one, I believe, in. My second class, if I remember. So, just try to click here, just try to click on this icon. I believe my mouse cursor is visible to all of you, and then try to search Copilot. Okay, so this is done by the way. So, now… Uh, what we are going to do. So, maybe we can try to, uh, you know, deploy this entire solution, right? Maybe we can try to deploy this entire solution over some cloud platform. So, as of now, this entire thing is running in my local host. I...",
+    "timestamp": "00:55:58.000",
+    "source": "summary",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "can you walk us how does a single api key will be able to access multiple LLMs? sdk is not needed its your proprietary stuff but can you teach us how to build a small app like streamlitflask app in which we can have functionality like euri api? - 1 key to access multiple llms",
+    "response": "Okay, chat option is disabled, so people are saying in a group… is it… it's not disabled. Uh, attendees can chat with everyone. Yeah, so now it's enabled. Now you can chat.",
+    "context": "",
+    "timestamp": "01:13:02",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "how long do we put effort daily",
+    "response": "Maniz is saying, what… what you're saying, Maniz? As long as I joined from USA due to time concern, I was not able to join a study class. Uh, not an issue. Uh, it's fine, so I have already uploaded the recording. By the way, uh, Priagraz is a place where my in-laws belongs to.",
+    "context": "",
+    "timestamp": "02:43:11",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "QQ on tokens consumption! This embedding operation has used my 605 tokens per execution  so 1800 for 3 different tries . Can you please also explain how these different apismodels decide how many token will be used. This will help us estimating the budget in our real world applications. I know I still have almost all of my tokens from EURI api , but want to understand in general how this token consumption works!",
+    "response": "Okay, so I believe, guys, I'm audible and visible to all of you. Good morning, everyone. Yeah? Okay, fine guys, so I believe everyone has joined, so let's start with the class. So yesterday, I was talking about, uh, basic of embedding, by the way, like, what technically the embedding is, and, uh.",
+    "context": "",
+    "timestamp": "02:23:25",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "but u can share the Avani codebase at least whoever is interested let them explore",
+    "response": "Uh, good morning, good morning, good morning, everyone. I can see all good morning messages, okay? Yeah. Okay, so, uh, now guys, uh, let's start. Uh, so basically today, I'm going to talk about a vector database. So, not just today, so even today and tomorrow. So, I will be talking about, uh.",
+    "context": "",
+    "timestamp": "03:12:32",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "what is bearer",
+    "response": "The core philosophy, a core logic behind an API, that what technically a meaning of an API is. We have used, basically, a curl command, and we were able to test our API. Now, today, so what we are going to do, so today we are going to extend our same lecture, and there are two more methods, a popular one. One is a put method, which has been used for update option.",
+    "context": "",
+    "timestamp": "02:15:33",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "A small question where we upload our assignments sir ?",
+    "response": "So we are going to start with the class. So, till then, just wait. I'm looking at your chat. So… Good morning, everyone, and happy Sunday to all of you. Yeah, shall we start with the class? Yes? Okay, fine. So, uh, yesterday we were talking about an API, so those who have not joined my today's class, so you can try to go through a lecture. So, lectures are already available inside your dashboard.",
+    "context": "",
+    "timestamp": "02:14:07",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "QQ on tokens consumption! This embedding operation has used my 605 tokens per execution  so 1800 for 3 different tries . Can you please also explain how these different apismodels decide how many token will be used. This will help us estimating the budget in our real world applications. I know I still have almost all of my tokens from EURI api , but want to understand in general how this token consumption works!",
+    "response": "Okay, so I believe, guys, I'm audible and visible to all of you. Good morning, everyone. Yeah? Okay, fine guys, so I believe everyone has joined, so let's start with the class. So yesterday, I was talking about, uh, basic of embedding, by the way, like, what technically the embedding is, and, uh.",
+    "context": "",
+    "timestamp": "02:17:37",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "is euri like groq ?",
+    "response": "And, like, uh, how API is going to work, how with the help of fast API framework, we can try to create an API, a GET API, and a POST API. Like, uh, this URL is helping me out to reach out to the particular system, and then, uh, route is helping me out.",
+    "context": "",
+    "timestamp": "02:13:03",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "what i understand 1536 diffrent point for this entence",
+    "response": "So, does deep learning and LP is required for this class, as I mentioned in the roadmap. So, if you're going ahead with a full-stack data science, and then if you are coming, like, for this generative AI, then obviously deep learning and LP is required. Otherwise, uh, it's not required. So, we have made it, like, independent of each other. There's some conversation which is going inside, uh. That's, uh, WhatsApp group, I believe?",
+    "context": "",
+    "timestamp": "01:01:51",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "why is uvicorn",
+    "response": "Yeah? Done? Yes? Okay, people are saying yes, done, fine. Why is Uicon? Because it needs a support of the UVicon library to execute or make any API, like, available to the entire world. And I will be able to maybe get the no module name FastFAST API. Why no module in fast API?",
+    "context": "",
+    "timestamp": "00:47:43",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Is AI going to reduce or replace many jobs especially Developers and Architects also seeing the mass layoffs by major product and service based companies?",
+    "response": "Okay, fine guys, so, uh, welcome to class. We are going to start in some time, so it's a first class, so we are not going to talk about anything technical in today's class, so basically, we are going to… talk about, uh, overall structure of the classes, what we are going to do, plus your own ecosystem, and many more things, and then… Uh, after this discussion, so I'm going to unmute you. And, uh, where you will be able to ask any kind of a question, and this is the pattern that we are going to follow in each and every classes.",
+    "context": "",
+    "timestamp": "01:16:15",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Sir, I had pinged in WhatsApp s doubt, can you pls check and reply",
+    "response": "And load my meetup Kia Jai. Yes, I hear. Bangalorem, I can do a… we were, like, doing a lot of hackathons and, uh, a lot of big meetups. In Bangalore, so… I can, I can plan, because, uh… Bangalore is a place where I stay, so it's very convenient for me to organize such things.",
+    "context": "",
+    "timestamp": "00:03:00",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Explain generative_ai in the context of generative AI",
+    "response": "How well be able to perform those embeddings with the help of, maybe, uh, OpenAI model, which is available inside Yuri, or otherwise, we can try to use any other model from, uh. Facebook AI Similarity Search, or you can say, uh, we can try to use even a ChromaDB, we can try to use a Quadrant, Pinecone, and many other vector DBs, which is already available into a market, which is going to make your life easy. Plus, it has been used for a different, different kind of purposes. So, our very first data base that we are going to consider is a Facebook AI Similarity Search. Yes? Okay, so I believe my screen is visible to all of you. Lets get started. So, the very first database that we are going to use it over here is a Facebook AI Similarity Search. Vectordb GenAI. Okay. So Let me close everything. Fine. So just create one simple So, Facebook AI Similarity Search. This is the database which we are going to discuss in a very first place. And, uh, I have just created a file for that one, so that I can write a code, and then I can try to do the experimentation. Hmm. Please use quadrant as well in a later phase. Yeah, so my intention is to discuss all of these databases, so not just, like, uh, FAISS, but, uh. Facebook AI similarity search, obviously, then ChromaDB, then Pinecone, then Babyat, and then Quadrant, all of these. Yeah, so even now, MongoDB supports our vector databases concept. And concept is, like, almost similar. Fine. So, first of all, guys, we are going to talk about, uh, if AISS. So, Facebook AI Similarity Search. So, that is basically a database name. So, in a sort form, in an abbreviated form, so we try to call it as a. If AISS. Now, so if AISS is basically an open source database, so Facebook has created it, and they have made it open source, so that you all will be able to use it by just doing some sort of a. But its advisable to go ahead with the Conda installation. Conda command is, again, very much simple, and you all will be able to do an installation quickly. Sorry, I think its available. Every one. Okay. So yeah, now a link is available to all of you guys. And all of these three projects are available in my system, yeah? In my system. Same system, yeah? I just have only one machine, so all of these projects are available in the same system. So, every project will be having its own dependencies, right? And, uh, again, most of the time, you will get stuck with respect to a dependencies conflict, because. Now, tomorrow, so Ill be talking about, lets suppose, a lang chain, maybe day after tomorrow, Ill be talking about a Langgraph Llama indexes. So, environment is important, and again, so whatever project that you are going to do in future, even in a company, right? So, you will end up creating a separate environment. Come on. But most of the time, most of you are going to face an issue while setting up a Python version. Again, its not an issue, so going forward, you all will be able to understand that you just have to handle a little bit, right? Handle a little bit of things. A command is, again, much simpler, right, much simpler, easy to maintain, and easy to, you know. Uh, there is another distribution you will be able to find out nowadays, called as UV installation, or UV distribution. So, UV is, again, lightning fast, obviously faster than Conda. Which Im going to introduce in a later stage in your class, that how, with the help of UV distribution, you will be able to do a setup, and UV is a very good, uh, dependency resolver. So again. Right? I believe my cursor is visible to all of you, and I have already sent you a link. Let me send you this link once again. So, after doing a sign-up, just click on this Windows, and then save it somewhere, and then click, click, click, install. Yeah? Okay, so Gopi is saying, uh, okay, wait for a moment, its still downloading, okay, fine. Both. Yeah, so fine. Just wait for, like, a 2-3 minutes, or maybe, like. Which we eventually, we are going to use it a lot, uh, because we are going to deal with the models, right? So, again, all this inferencing, well be able to do it with respect to a PyTorch. And again, even in production, you are going to face such kind of issue. Try to install Python 3.10. Although, in my system, so, latest version of Python is already available, right? But thats okay. Thats okay. It is not going to touch that particular one. Which is required, and here is your environment location. So, like I said, it is going to create a directory. As simple as that. Fine? Okay. So, this is the meaning of an environment creation, by the way. So, whether you are going to use a conda, or whether you are going to use a Python, a plain Python, whether you are going to use a UV. So, we have to do pip install. Hi, it is T-A-L-L pip install, and we have to basically do an installation of our Facebook AI similarity search database. So, if AI, SS hyphen CPU, so this is a library name that you have to install. So, pip install Facebook AI, similarity search, CPU, it is asking me to install, uh So just Google installation of this one, Facebook AI Similarity Search Database, CPU version. Again, pinging you the code. And, uh, yeah, wait for a doubt clearing, so that I can take access of your screen. So, I can get a data from a multiple sources, and again, in a real time, so people are going to give you a data, again, from a multiple, different, different places, right? There is a possibility. Maybe data will be available in some SQL or NoSQL databases. So there is a huge, different kind of possibilities that my data set will be available into a different, different location. There is a possibility, right? So, and again, there is a possibility that data will be coming from a multiple different different sources, maybe from a S3 bucket, maybe from Azure blobs. Or maybe from some databases, and there are hundreds of different, different databases which is available, maybe from a different, different, different, different kind of a file system. So, as of now, Im going to pick a data from this page. So, on your own page, there is a page called as Founder Story, and its a small story about me, which has been mentioned over here. Like I said, so this is the data which Im just trying to do a copy and paste from some of the website, right? But there is a possibility that you will receive a data into a PDF format. Subset of it, yeah. So, this is the dataset, uh, which is available, right? This is the dataset which is available to me. By keeping some sort of an overlap between our chunks. Overlap, and why we are going to maintain that? Now, here, so we are going to call data.strip strip, so it is going to eliminate all those leading and trailing. Now, but again, that depends upon the kind of a problem statement which I am going to solve. So, that depends more, like, on a business domain, or, like, the problem statement that we are going to solve. So, as of now, uh, just in a symbolic manner, so I have called data a strip, so which is going to remove leading and trailing spaces from the dataset. Im calling that dataset as a clean data, lets suppose, yeah? But on top of this, we do, again, a lot of processing. So, lot goes around, by the way, in terms of, like, you know, building a complete data pipeline. And again, thats a major roles and responsibility we all. And with certain chunk size. So, in one single sentence, or in one single data, I will be having only that much number of the characters, or maybe I can try to define it based on the words, whatever suits me. So, I have to maintain even a relation. Means context, right? So, if there will be an overlap between our data. Right? So, just to maintain that context, Im going to maintain the overlapping, yeah? Overlapping between. 800. This is the maximum character which I have given. So, till 800, okay? So, this is line number 1, which Im going to maintain. Right? Line number 1, which Im going to maintain. And then, what Im going to do, so Im going to append, so chunk, CH. Lets suppose. Why? So that I will be able to maintain a overlap of 100 in between, between our first sentence and between the second sentence. Thats the reason I have written I is equal to I plus max care, means 800 minus. Eyes here. So, next time when I is going to start, so I is going to start from where? So I is going to start from 700, by the way, and then 700 plus 800, so technically it is going to be 1500. So, it will go till 1500. And again, Im going to reset the value of i at 1400. Simple, right? And then again, from here, Im going to start, so that I will be able to maintain the overlap of 100, 100, 100 in between. Im able to maintain the overlap. Thats it. Anyone who is not able to understand, by the way. Yeah. Why do we need to maintain the overlap? So we do we need to maintain the overlap so that we will be able to maintain a context, a little bit of context, we can try to. Like I maintain in both the sentences. How to decide the overlaps? So these are just a hyperparameter, so we do hit and trial, a lot of hit and trial, based on the dataset, and then we try to maintain the overlaps. Not more than that, yeah? I can, I can try to, like, uh, play with this one, so I can try to maintain maximum character is equal to, lets suppose, 300. Lets suppose Im going to maintain this as a Uh, 300 over here. And, uh Here, so lets suppose Im going to maintain 100. Now, there are 8 datasets which Im able to create. So there is 8 lines which Im able to create out of my dataset. And all of these lines are available inside a particular list. So, you can try to clean those data. Maybe dataset is available in some different languages. So, maybe you can go ahead again with the cleaning operation. Again, this code is a very simple one, but yeah, those who are not able to do it. Right? There is overlap, Im, like, trying to maintain between. Two sentences, so that it will be able to. Maintain a contextual information. It will be able to understand something like, uh. Um, some inability libraries, which is available to all of us, so you can even try to use that one, but more or less. Into an embedding, into a vector space, which is again very, very simple. And, uh, it is going to give you the embedding. Fine, it is going to take a data, and it is going to give you the embedding. This is a very, very simple function that is already available. Yep. Can you copy and paste above code? Yeah, above code, I have copy and pasted, and this code is already available here. So, go to Euron, go to a Yuri. How it does. Now, here inside this one, so we are using our OpenAI-based model. So, again, this is a multilingual model that we are using. It supports hundreds of languages by default. Right? It already supports hundreds of languages, because while people was training this particular model, so obviously they have used a multilingual data set. But, uh, and again, one of the lightweighted, one of the fastest embedding models, and one of the low-cost embedding model you will be able to find out in a market. There are, I mean, hundreds of other embedding models which is available, right? Yesterday, I have used some model from a Hugging Face, a Quen model I have used from Hugging Face. Now, those who are not able to follow along so far, let me, uh, give you a copy and paste of this code, one by one, once again. Chromadb, whether its a Facebook AI similarity search, or any other databases which exist in my local, or maybe which is available in some other platform, right? Okay, so here Well, unnecessary, it has generated a code once again. Again, keep it blank. So, there are two blank lists I have created. One is an embedding list, so where Im going to keep all of these embeddings, which Im trying to produce, and then one is a meta list, so where Im going to keep. Keep it inside a float 32-bit format. Numpycompatible, and along with, uh, Facebook AI. And it is going to create a meta-information. And all of this information will be available inside the embedding list. And it will be available inside the meta. So now, if Ill go and check my embedding list. I have all the data, right, available in 432-bit format. And now, if Im going to check my meta. Right? So, ID 1, this was the text. Id 2, this was a text. So, Im just trying to maintain a proper metadata information about my dataset. So, this was our actual data, and uh This is basically our respective. So now we have a meta-information, and now we have a data which is available into a vector format. Fine, which is available into a vector format. Uh, now what we have to perform. Type of this data. So, this dataset is available into a list format, because I have created a simple, plain list, and inside that list, I was trying to keep all of these data. Now, we can try to send this data into a. Facebook AI Similarity Search. Lets call the normalization. So, FAI. I think I have not done the import of, uh Facebook AI Similarity Search. So, lets try to do an import of import Facebook A similarity search. Just import it, guys, everyone. Facebook AI Similarity Search dot I can try to call normalize L2. To define. My total index dimension inside of Facebook AI similarity search. So here, what we can do is that, that we can try to call FAISS. Making sense? Yeah? So, basically, its in-memory as of now. Its available into our memory, its available into a RAM as of now, by the way, yeah? I can try to even create a physical file, and I can try to even store these indexes. Into any kind of physical file, by the way. Everything is available into a in-memory. Now, so, only this line of code, guys. Just imagine. Meta-information, because even this meta-information is available in a variable, so technically its available into a memory as of now, right? So, once Im going to restart my computer, or once Im going to, you know, close this entire VS Code. Uh, so, just try to store the index of So, the answer data, if AISS. So, this is going to be the file which Im going to create, right? So, this is the name of the file, and this is the file extension. So, Facebook has similarity search. Indexes, right? So I can try to simply call Facebook AI Similarity Search. Serialized file, you will be able to find out. So technically, all of this data is available over here into a bytecode. Its a serialized one. Its very simple. Facebook AI, similarity search, call it, and then call it, like, write indexes. Uh, whatever meta-information that I had, so ID and textual information. So, yeah, all of these informations are available to me. Yeah? So now its available inside my hard disk. Im able to create a physical file. Yes? Is FAISS is a standard command? I mean, like, there is nothing called a standard, non-standard command, its just a library, right? So, I believe those informations are already available in that particular data set, right? Those informations are already available. Now, anyone who can explain me this result, I believe we all can understand, like, its a very easy one to understand it. Available at array index 2. I think even with respect to meta-information, I can try to, like, go and check, right? And even I can try to write a Python code. Uh, now, if Im going to call FAI. Ss SS.normalizeL2. And we have Waviate. Yeah, so we have so many different, different, different, different kind of databases which is available in the same segment. And this link will be available even inside your dashboard. So one by one, Im pinging you a link of, uh And, uh, thats the reason, so we have discussed about an API key in the very beginning. Because, again and again, you will see that we are using some of the services, and over there, people have exposed their entire services as an API key. With API key, by the way. Instance, by the way. And, uh, yeah, rest of the things are completely fine. Access the cluster, so I can try to click and again, they are going to give me the sample code by which I will be able to access the cluster. Which is available in some of the cloud platform. And quadrantClient. I can try to say, uh, recreate collection. So, recreate collection is a method which is already available. So, models.vectorparameter, we have to give. So, these syntaxes are already mentioned even inside the documentation. So, again, no need to remember the syntaxes. Even I dont remember it, because there are, like. Hundreds of such databases which is available. Uh, so here, it is just asking me quadrant client, fine, and Im giving collection name, and then Im giving a vector parameters. So my vector size is basically 1536, so I have given that. So, making sense, guys? Yeah? So, as of now, there is no graph which is available, thats fine. So all of these parameters are available in this place. Now, so, lets try to prepare the data so that I can dump this data. So, Im going to prepare all of this data, and Im going to keep it inside a points. Okay, leave it. I have to create it once again. This is a separate file I have created, right? I have to do it once again. Copy my data So fine, guys, do it once again in this file. So, whatever we have done in terms of preparing the data, right? So, Im just doing it once again in this particular file, because I have changed the file. So, previous file was different, this file is different. So its not available. Im able to create a chunks. Now, once Im able to create the chunks, I have to convert this entire data into an embeddings. Yeah, so Im just trying to convert chunk is available to me, now Im converting my entire dataset into, uh, embeddings. So simple, like, the previous step, uh So now, embedding is available to me. Yeah, embedding is available to me, as you can see. Now I have to, like, uh, you know, convert this entire list, because this is the list. So, once my embedding is available, now what I will do so, now Im good to like a go-ahead with my data dump inside a quadrant. Jip off chunks and embeddings. Again, remove autocompletion. Vector, yeah? So, this is the data. Again, this is the data. All of this data has been stored over here. They are trying to, like, you know, build more and more features, but even now, so you will be able to see each and everything, and again, so you will be able to, like, see an option called as Find Similar, so if Im going to click over here. Right? So now my dataset is available into a quadrant. Once data set is available into a quadrant, I can even try to do a query. And, uh, I have to find out a similar kind of a record which is available into my quadrant. The record which I have already sent. So again, same process, same procedure we are going to follow. So, first of all, well try to. Yeah. Now, so, once my response is available, like, once this particular response is available to me, uh, what I can do is that, that numpy. Anyhow, it was available into a similar format. Okay. So, this is the dataset which is available to me. Now, I can try to call quadrant Yeah? Right? So, the only matter of fact is that, that Im trying to use a database, which is available over a cloud. Im not doing any kind of a setup, by the way, in my local system. Im not going to do any kind of a setup. This database is already available over a cloud, so I have just, like, taken a URL and started sending a data. As simple as that. Yeah? In case of FAISS, so there is a function which is, like, a flat, index flat IP, so it means inner product, right? So, that function has been designed in that way, that, okay, fine, so give me an inner product, and if you would like to normalize it, normalize it. Again, there are multiple ways to store the data. Lets suppose my data record is. And again, Im going to make an announcement inside your group. I have already made an announcement, I believe, one time in a group, but yeah, Ill make announcement once again. So, next week, Im not available. Next weekend, Saturday and Sunday, Im not available, so there is no class next weekend. You can plan accordingly. I think I have already discussed in my studys class, I believe. But yeah, let me repeat it once again. So, hes a very nice guy, an IT grad, and then hes going to join Google next month itself. He has already cracked a Google. And hes having, like, a lot of experiences in data science, ML, AI, NLP, and again. Again, so lecture will be delivered by a mentor called as Ajay. Amazing guy. And as a full-time, and then as a part-time, so hes going to dedicate his Saturday and Sunday with Euron, and hes going to deliver a lecture for entire full-stack BEF development. And that, too, in a modern way, with AI and barcoding and everything. Once it will be done, then it will be available. But as of now. No. Can we send me the whole code for the cordant? Yeah, so Im going to upload this code, uh, once Im going to upload this recording, right? That will be available in next, like, a 3-4 hour itself. Data science ka Hindi bhai ka, so dicte hain, time melega tuajay ka. Out-of-the-box discussion. So, how about starting a young Euron? Young Euron means where we can teach AI and data science and web development and all those technological stuff. But I believe in an age of AI, so when AI is becoming a mainstream game, even in the schools and colleges, mostly lets talk about schools, right? So I have seen that people have started using AI to do multiple things, right? Starting from teachers to students, and again, AI, uh For example, lets take an example of publicity. So, they have, like, made AI available to everyone. Whos having an Airda subscription, right? And Dave for a study, even for India, so they have released a dashboard, so where you can do all the financial analysis. Right? Of the data. So I think AI, uh, even for our kids, its becoming, uh, mainstream, so keeping that in our mind, Im thinking of, you know. Uh, AI included in your kids syllabus? Yeah, so, uh, UAE, its included. China, they have made it mandatory, right? Even for our kids of 6th grade, so they are supposed to learn AI, and they have to do the implementation. Hardly teachers of the primary education was about AI. Believe me, go to a college. You will see a different reality. Hardly teachers in a college knows about AI. I mean, like, they know about AI, right? But, I mean, like, its like, uh, on a very different level. More than my recorded one. Uh, because recorded one is a little bit boring, and again, retention see, even there is a platform called as Udemy, right? Yeah? Right? We all have purchased those courses, and just try to recall that how much percentage of those courses you have completed. Udami itself claims. Like in some of the quarter. It simply means that that, uh You know, uh, see, courses are available, contents are available, even whatever Im trying to teach in a class, or not just me, maybe some other mentor are trying to teach in the class, right? Now, contents-wise, contents are available. Enough contents are available on YouTube and everywhere, every platform. I was not able to complete it, right? Because the only thing which was lagging is a discipline, and we are not that disciplined enough. And again, its not very interesting, right? Youre watching just a recording. Obviously, like, we can go and watch a movie, because a movie gives us a dopamine hit, it entertain us, so obviously we can sit for 2-hour, three hours, we can finish an entire movie. But, same, you cant apply with the courses, by the way. Okay, so Im just going to lower your hand, and once again, guys, those who is having a doubt, so please raise your hand one by one. Those who would like to share their screen, so ping me in a chat. So, how are we going to maintain, uh, periodically? In quadrant database 3. Over there, and just a flag, flag, basically. You can try to send one single flag over there, and with the help of flag, you will be able to maintain it. Yeah, so there is there is something called a concept of deduplication. So, basically, in case of deduplication, if youre going to enable it, uh, what it will do is, so if there is a duplicate data which is already available, automatically it will try to match it, and then it will try to discard it. It will not try to store it once again. So, you can try to go ahead with the deduplication. Even in Facebook AI similarity such, there is a concept called deduplication, which is already available. Reduplication. Okay, okay, fine. My second doubt is, uh, you have sold on function iPad, something, right? Can you please explain once again, sir? Yeah, as of now, Im trying to use this OpenAI model, right? Small case model Im trying to use, and what is a vector size it is going to return me? So, interacting with LLM, right? Maybe the security base is the drawback, potential impact. And lets suppose I have basically hosted my Facebook AI similarity search on my EC2 instances. Can we go to get the help from LLM, right? By the time the what our data decide data is going to traversal from, uh, VectorDB to. Uh, LLM model, sir. There is some significant drawback, right, for the security base. No, no, no, again, again. So there are many open source models which is available. Open source LLMs which is available, right? A good one, I would say, right? So, no one is no one is stopping you, by the way. No one is stopping you to host your LLM, right? Host your LLM. Plus, host your own data, which is available into an embedding format, right? Which is available into a vector format. So, lets suppose each LLM is available in my server, even data is available in my server, so Im not sending any of my data to the LLM, so how there will be a data breach at all? Yeah. So you want so you want to be insult the LLM model in our local, but does it need some internet search or something, right? Audible? Hmm. No, not at all. So, not local. Maybe you can add to install it into your own server. So, your own GPT API, yeah. So if youll go through this video, right? So, I have already provided even a documentation, and in this entire video, I have shown that, that how you can try to take a big LLM, big LLM is a 20 billion parameter model. Chatgpt model Im talking about, right? Uh, put our 60 times, some time is failure. Its not for regularly. Sometime, uh, we got a failure. Maybe in the morning time and the rush time is getting failure, sir. So that is, again, another parameter that we try to set every time. We try with the three times, you know, we put some while loop or something, and we retry the three times, even though but sometimes it succeeded, sometimes its failure again. We are not able to compute, we are not able to extract it right. There can be a n number of things. So, again, its not just about the code, I would say. Maybe well have to look into the hardware configuration as well. Uh, what barrier containers can there be pelleto? Id like to thank you, both Puria. So, MCP wallah jo hai po me peraatabi aapne jo deliver. Sir, uh, Hamari use case may MCP just mujay, uh, patakar nata ki keisterike Sam implement kasakt hain. Chatbot ganaya hai, aur rah hum look goosekar hain. Its no different, different service now hug a Cloudier, or OpenAI mevon nicha dikhne lakhtah maraara agent? Ah. Karti hai au firu. Workflow help. Hello, MCP Ektona Beach Manai Baholk creditworth MCP ga. Ill tell you the reality, basically. What reality about MCP. So, nowadays, uh, people are talking about MCPs. Technically, agent bhai karte hai. Mcp protocol. Influencer Baha Jada Huchay hai. Right. Uh, our influencer will be rather hi, basically, woe category hai basically, just go kuch fare ini parta hai ki. Likes and views arang gini aare. All likes and reviews out there, Neurology, but hai. He is like implementation the under, yam lo karne. Agent-to-agent Baj, agent matlab kehab home agent pra hangy aaphlog aapko apo saunya, its nothing but just a function. Check, a function with a LLM capability, thats it. Well, right? Actually, masakush bin nahi hai. Toh, MCP bhi Raturat aya, aturat geya, now those influences are not even talking about MCPs, and agar aap ja humseho ghana, ki bahi MCP karin batadho. Ill take another AI application dali huh? Usy mein seh application ut halo, aur wahapara de Khai humanki jo MCP inspector hai. Waha parek toolko aap kasi exposed karoge, aur ne it to fira aap cloude kendar kasi aapkun ko expose kar, okay? Taki? No, Cloudy LLM access karta hai, right. Ab MCP banakaram kush tool dal rahin. Kuchy bhi calculation akuj bhi logic karne ke liye. Custom tool banayak ya. Right. Or, data laga, and then wohage LLM keyword. Thank you, Bhutanatha. Jisei Hamara ape jo hamara application hai. Uh, tarike seh haiki Ki jaise how to what are the HR policies for XYZ company? Huh, huh. Apka aapka karughe, apig function banaoge, just come to tool both hai, MCP tool, bolte, right? Apek function lihoge, jahapar aapki jo HR policies hogi. Ap API ligtoona. Right. Url aki woke hot hai, abo URL specific ho, mat lavo neutral hoga. Koi bhi programming language ko, consume kar saktah hai. Knn wo use kathai? Part memory ranking vague ragar ke Of course, hai. Similar use cases as well pay. Both are categories, joking, similar type ki hain. To have already relevancy jo hai wo keyword-based hogel. Hai. The room booking hot yogi amare aap mein. Elastics has by default ka karta hai, keyword to keyword karta hai woh. Think hai. Elastic, right? Now, embedding usi ke uppartaina, ki embedding jo habapura kapura match kaweit ni karta hai. It will never wait for a complete. Identification. Scale ho gi hai. Toho 1536. Ek dida again. Toh, obviously, jab dimension mere ballah hoga. Or, uh, Hamarajo document database may put a rag mein. Meeting room meeting booking, ase karke guch hai. So, semantic contextual understanding, Joanna. Agar mein DevOps training muja search karna hai. The word keyword voidal hai room meeting wala hai, tos mein room ya meeting honahi chai. Jab yeh do word utte hab bekind me, k, and then use kota us mein. So, Abhar user room meeting to naidale. Kara. Contextual donke sentiment jo hai contextual ya semantic. Understanding the Bultne Shad. Booking wala yana jihada. Relevant document. Toh, is my relevance, bohot cases mein hotahay ki agar wohi keyword nahi dalah hai jo rag document mein hai. But agar sentiment wahi pariho, to will document relevant sub-super VEI, toh iski contexto semantic understanding hum kesema hai, kar. Uh, Eric, were gonna talk about that thing. Uh, just domain dije. Yeah, jitane bhi is keen meaning ho sakte hai. Toh, basically, try to give me that, and then usuke through Hamlo search karate, but again, wo search heavy oya tayko ki, lets suppose ki aapne ek simple sentence ek dala, and then uska jo hai uske apne pahach multiple. Permutation combination benali hai. Toho into 5X so, yeah. Toh wo search bhiap karyga, toap ka 5x search query johe, wohapar bahi aata hai, toh, in terms of, like, a compute and in terms of akaja latency hai, umaha par ingi jaatai, toh, this is one of the approach which I remember we have applied. Uh, apart from Hamlog, Malakushkus rule-basedander. But, uh, this was the major implementation that we have done. Okay, before sending for the retrieval, lets send to the LLM and generate all the possible. To an embedding vector, sent to the LLM, ask it to create a multiple query around it, and then which context we have sent kara, opponent documentar. So, what we were doing, so we were trying to append our context, we were trying to append a memory, sending to the LLMs, it will try to because LLM subset best in terms of handling a multi-languages. Right, those were we were sending to the LLMs with our context and with the memory. Generally, Amlo, we have tried with the memory, but again, there is not sufficient memory, lets suppose ya baak kar rah meeting room ke bar hai mein. Take care. Toski ain miras mein morning ya bajada. So in that case, we were trying to even send append memory plus context and sending it to LLM, and then just say return arata. Right, so trichoruma is, sir, I think do web search uti hai. You do web search hoti hain. Jokia hai. Ishkoga restrict karna hai for a particular region, or yehuta matap? Uh, traffic, traffic, traffic, inbound or outbound control karate. Solution, right? Ki So, inbound workar a set kart logina, ki is country ka, ya fir ye IP address johai yafir east system sa johyme kare, aur mere esport pahitnaker ko ini kar pahika, us country seh. Bill says, though, like, altogether, aapka bohot fundamental hai. Basically, aap search karteho wala gala pages, sala gala index. Its like a very different kind of a, like, a system that Google has created. Taravjana Gulhay, AI Full Stack Architect of. So, system design, DSA. Toh system design. Because component plus real-time system design, ke matabahi humne ye problem solve kiya hain, that to add a scale kia hai. And then I know ki. Hai. Who recorded value, hybrid value. Time ni will para recording kami. Opo data science system is AI, basically. Yeah, you need to deploy again, I think. Uh, this building. Python 3.1 is not available, okay, not an issue, well download it. So that, again, error is coming. Yes. A hair. So again, error is coming. What is the error this time? Again, the fail, it will come, no? Yeah, because in your system, so again, I have to handle your space issue, which you have already created in your system. Yeah, there is a workaround, I can fix the issue, because I was able to see the location, but again, unnecessarily, it will give you a problem again and again and again. So, not just today. Today, Ill fix it, but again, tomorrow we will come with the same thing, though its better, just wipe out the system and do the installation once again. You have the OP team, operator anaconda. So because of the again, I searched on ChatGPT, and it, uh, told me that dont create the. By default, by default, it was taken. But it was not allowing me to install. So, again, I asked to ChatGPT, and it, uh Okay, lets come down. Okay, fine. So, you are basically into a V environment, virtual environment, which name is basically a base environment. And again, in your, like, editor, left-hand side, uh, V environment, and then. No, no, not this, not this. No, no, no, that is for a creation, right? It is trying to create once again, so So, commande, aapko saif past second lagada. Uto depend karai. So, like, in time, both Adaliyah, again, its good news. Its like a folder, yeah, jawapusco library, call karte ho, import karte ho, tap kya karte host folder mein jatta hai. Auruska supporting file ko le kyata hai. Ita nahi yo, thai environment ka matla, buskel ahu shuta bin USA. Yeah, I said, arent you? The MAI inside that, you have an API testing, and inside that there is a testing.py file, and there is a directory change, and it is not able to organize it. Go to render. Ill show you. Ill tell you how to do it. Fine. So, Gen AI, and then main, and then root directory. To your repo? So, you have a GenAI, and then you have your main, and then API underscore testing. Now, yeah, delete slash, delete slash as well. Forward slash? Okay, so now, see, build command is requirements.txt, right? And it is available at which location? Api testing. Another issue it may give you, I dont know, but Lets check. Well wait for that. Hi, I made a mistake, okay. No, fine, not an issue. Go with the again deployment. So, here Um, yeah, it has started deploying. Um, uh, main virtual answer, can I ask the question? Okay, so when we did this, uh, you know, FAIS.indexflatiphip IP. No, no, no, no, just show me, show me, show me that. Uh, SSL certificate verification, error verification failed, I think there is a key issue. Just show me the above one. Because Im getting a similar error in when Im trying to if you see the bottom part, Ill just take the screen once again. So this condo is already installed in my system. In the different folder, but at least its allowed in that particular version. I have seen, uh, certain environments also that I have created. But when Im trying to, you know, install it, I think this code is correct, uh, the syntax. So, uh, then certain things are Uh, getting messed up. I know from prior experience that you do not entertain all these, uh, chats that you see in the chat window because of sheer lack of time or repeated questions. Undermine those, or boost up certain requests, because I have been asking. So generally, what happens is, like, when people are, like, you know, sending a message frequently. So, again, Zoom is Zoom, which will show you the message, but Im a person, right? Im a human being. I can focus only on certain questions. If questions is, you know. Whatever I see, I just entertain it at that point of a time. Yeah, but the one problem that I have is that now were at a rudimentary stage, right? So, if I miss something, I probably, after class, I will Ill have to do this entire class again, thats okay with me. But, uh, moving ahead, uh, as the classes get more complex, if we miss one step. Comes without stream. A simple thing is, even if Im going to skip one topic, and if people are even if Im, like, not able to explain one topic in a clear manner. Yes, certain of the people who are also raising the same questions, which was entertained much later on. Probably it hit your eye at that point of time, I understand. Yeah, because immediately I dont need it, and if I will keep on entertaining all the questions, then. Right? Everyones code will be literally different. But again, the core fundamentals is going to be exact same. There is no changes at all. So, this is how actual development happens. So, again, we write a 10th house line of code. Even 5 years back, when there was no AI, right? So we were writing a 5,000 line of code 10,000 line of code. Now, none of the code or none of the lines we remember, right? We just remember the concept. So, its more like finding the solution, knowing a lot of things together. So, as of now, if someone is going to come and claim that Im master of one. With the help of AI. And if youre not doing it, again, so someone else will do it with the help of. What I understand is that, Abhito, it said its become a necessity, uh, because I am actually Im from Telecom, so it is completely not related to me. Subject HL, right? Hara industry mein hai. Change hoge ya. And again, aap totalasana. Exactly. But copy-paste karke, or, like, reverse engineering karke? Unone hai? Sabanaliya hai. Exactly, exactly. Take care. Is it a move fast. See, aapkona parfaito tani, dunya mein perfection aka cheese ini hotay gush bhi. The perfection is just a state of mind. Kia perfect hai. Okay, so fine guys, thank you so much everyone, and take care, see you again, not next week, so next week, Im on leave. Ive already made an announcement, Ill make an announcement again inside the group. Uh, again, those who will be joining, uh, are new group members, so help them out to understand that. There is no class next week, right? And, uh, yeah, so next to next week, again, well try to continue from the same state, a vector database. So, we are not done with the vector DB.",
+    "context": "",
+    "timestamp": "00:05:42.000",
+    "source": "instructional",
+    "quality_score": 0.6
+  },
+  {
+    "instruction": "I wanted to know for assignments upload how do we do that ? joined later to the bootcamp thats why asking",
+    "response": "Yeah, shall we start with the class? Yes? Okay, fine. So, uh, yesterday we were talking about an API, so those who have not joined my today's class, so you can try to go through a lecture. So, lectures are already available inside your dashboard. Uh, materials are already available, assignment is also available for my today's class. So, anyone, anyone who have missed my study's class, so please go through that particular lecture, and uh, yeah, so you all are welcome in terms of asking any kind of a question with respect to.",
+    "context": "",
+    "timestamp": "02:23:12",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "if we have 100 records from source, would it transfer the json at a time or part by part to server?",
+    "response": "So, yeah, most of us are from India, and, um, yeah. Good morning. So, guys, as I have already announced inside the group, that today I'm going to talk about API, basically. And not just in theory, so obviously.",
+    "context": "",
+    "timestamp": "00:21:41",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Not sure why euri is not allowing me to create api key",
+    "response": "Yeah? Everyone? Class, start honeepa, chat, disable Kardina, please. Yes, for sure. So, does deep learning and LP is required for this class, as I mentioned in the roadmap. So, if you're going ahead with a full-stack data science, and then if you are coming, like, for this generative AI, then obviously deep learning and LP is required. Otherwise, uh, it's not required. So, we have made it, like, independent of each other.",
+    "context": "",
+    "timestamp": "01:04:20",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Summarize the key points about programming",
+    "response": "Api access, so I believe publicity. So before that, we were not given an option to create an API key, so by default, when you will log in, there was an API key, and what we have done, so we have done the little bit of modification, just like any international platform does it, right? One hard encoding, TFIDF, all these approaches are already there, right?",
+    "context": "Api access, so I believe publicity. Is also giving you a $5 of credit in terms of API access, but here, so you are getting more. How you can host it in a local, plus how you can host it on a cloud GPU. Not just that, how you can create the API. So, if you will go to Yuri API, by the way, so let's suppose if I'm going to URI API. You don't have to do any kind of installation, you don't have to do any kind of a setup, and directly call the APIs. So here, let's suppose I'm going to copy this API, a...",
+    "timestamp": "00:06:36.000",
+    "source": "summary",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "When will we use embedding endpoint?",
+    "response": "Okay, so we'll start in 2-3 minutes, so let other people join, and then we will start with the discussion. Plus, we were able to even test it with respect to a curl, with respect to a browser, and with respect to our postman. So we have used Postman, we were able to test it, we have used browser, we were able to… test it, and um…",
+    "context": "",
+    "timestamp": "02:04:23",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "regarding python basics how many lecture should we see",
+    "response": "Okay, so, uh, can you plan this in progress? So, see, so once you say yes, right, so you keep on getting a demand that, okay, do this, do that everywhere, but yeah, practically it's not possible. So, first of all, I'm going to, like, take a lecture. I'm going to discuss topics which I have to discuss, uh, for today, and then, so obviously, if you have any kind of a problem, or if you would like to discuss any kind of a doubt.",
+    "context": "",
+    "timestamp": "01:57:29",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "office is where at bangalore?",
+    "response": "Uh, after this discussion, so I'm going to unmute you. And, uh, where you will be able to ask any kind of a question, and this is the pattern that we are going to follow in each and every classes. Uh, easily. And, uh, you will be having a screen sharing option as well. And, uh, I have an option from my side, so where I can even take control of your screen, and if I have to do anything in your screen.",
+    "context": "",
+    "timestamp": "01:02:36",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "how to deploy the code into server?",
+    "response": "That is also possible, uh, case-by-case basis, right? So if you are facing any issue. And, uh, this is how we are going to conduct our classes. I believe I have already set the agenda, or I have already set that how classes is going to happen in my studies induction session itself. So, starting from our home screen, or maybe a roadmap, or Euron+, Yuri APIs, just a brief introduction. So, I haven't gone into a depth of anything, but yeah. So, introduction about the.",
+    "context": "",
+    "timestamp": "01:54:38",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "can we pull the data directly from the confluence page and create an search tool kind of chatgpt to serve the curative results. ?",
+    "response": "How we'll be able to perform those embeddings with the help of, maybe, uh, OpenAI model, which is available inside Yuri, or otherwise, we can try to use any other model from, uh. Hugging face, and then we can try to convert those data into an embedding vector.",
+    "context": "",
+    "timestamp": "02:19:04",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "sir, please use other colour when you draw, red is not visible in my pc.",
+    "response": "Yeah? Everyone? Class, start honeepa, chat, disable Kardina, please. Yes, for sure. So, does deep learning and LP is required for this class, as I mentioned in the roadmap. So, if you're going ahead with a full-stack data science, and then if you are coming, like, for this generative AI, then obviously deep learning and LP is required. Otherwise, uh, it's not required. So, we have made it, like, independent of each other.",
+    "context": "",
+    "timestamp": "01:07:18",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "can you give access",
+    "response": "Uh, attendees can chat with everyone. Yeah, so now it's enabled. Now you can chat. Okay, fine guys, so, uh, welcome to class. We are going to start in some time, so it's a first class, so we are not going to talk about anything technical in today's class, so basically, we are going to… talk about, uh, overall structure of the classes, what we are going to do, plus your own ecosystem, and many more things, and then…",
+    "context": "",
+    "timestamp": "01:47:28",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Why should children learn AI, unless they get its benefit in their school exam or they are self-motivated?",
+    "response": "So in some time, maybe in next 2-3 minutes, we are going to start with the class. Now, so, in today's class, I'll be talking about a practical implementation, that how we will be able to do this embeddings in our practical manner by using some of these databases. For example.",
+    "context": "",
+    "timestamp": "02:30:16",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "Thanks for covering these vibe coding platforms and how to use it, will be checking how useful they are in my project works.",
+    "response": "In Bangalore, so… I can, I can plan, because, uh… Bangalore is a place where I stay, so it's very convenient for me to organize such things. Now, so yesterday, the way we have connected the entire class, so in the exact same manner, we are going to conduct a class.",
+    "context": "",
+    "timestamp": "01:41:52",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "what is port forwarding",
+    "response": "https:www.postman.comdownloads",
+    "context": "",
+    "timestamp": "01:18:06",
+    "source": "chat_qa",
+    "quality_score": 0.8
+  },
+  {
+    "instruction": "Sir there is much noise about AGI, could you please tell about it",
+    "response": "Maniz is saying, what… what you're saying, Maniz? As long as I joined from USA due to time concern, I was not able to join a study class. Uh, not an issue. Uh, it's fine, so I have already uploaded the recording. Okay, so, uh, can you plan this in progress? So, see, so once you say yes, right, so you keep on getting a demand that, okay, do this, do that everywhere, but yeah, practically it's not possible.",
+    "context": "",
+    "timestamp": "01:41:44",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "How to find models of euriai as we do in openai",
+    "response": "And, uh, I was writing a lot of code, and I was doing a lot of things with respect to SAP, so… there are multiple models in SAP. To build or to develop anything without access, without having an access of any kind of LLMs. When I say LLMs, large language model. Those who don't understand, it's completely fine. Anyhow, I'm going to give a class on that, a lot of classes.",
+    "context": "",
+    "timestamp": "03:55:42",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "young euron for 10th pass student but its in hindi ?",
+    "response": "Now, there is a possibility that this project requires Python version 3.10, and its dependencies, right? Because we will end up installing a lot of libraries. Maybe this required 3.11, and this required maybe 3.13, yeah? So all these three projects requires a different, different Python installation. So, every project will be having its own dependencies, right? And, uh, again, most of the time, you will get stuck with respect to a dependencies conflict, because.",
+    "context": "",
+    "timestamp": "02:25:09",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "How to stop our server, which we have hosted on Render.",
+    "response": "So we are going to start with the class. So, till then, just wait. I'm looking at your chat. So… Good morning, everyone, and happy Sunday to all of you. Yeah, shall we start with the class? Yes? Okay, fine. So, uh, yesterday we were talking about an API, so those who have not joined my today's class, so you can try to go through a lecture. So, lectures are already available inside your dashboard.",
+    "context": "",
+    "timestamp": "02:23:05",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "What is the issue here :",
+    "response": "So, whatever system you will be able to see in this entire world, right? Even whichever app that you are using in your mobile devices, whatever BEV portal that you are using as of now. Uh, not now, that's completely fine. But yeah, the entire world, whatever software, whatever application that you are going to build, so without understanding an API.",
+    "context": "",
+    "timestamp": "03:13:06",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "can this api , i can access in office or any firewall will restrict ?",
+    "response": "Good morning. So, guys, as I have already announced inside the group, that today I'm going to talk about API, basically. And not just in theory, so obviously. Uh, first of all, we'll try to discuss an API, a concept of API in theoretical term, and then we will try to.",
+    "context": "",
+    "timestamp": "01:59:32",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "cant we use --reload option on render?",
+    "response": "Plus, we were able to even test it with respect to a curl, with respect to a browser, and with respect to our postman. So we have used Postman, we were able to test it, we have used browser, we were able to… test it, and um… We have used, basically, a curl command, and we were able to test our API. Now, today, so what we are going to do, so today we are going to extend our same lecture, and there are two more methods, a popular one. One is a put method, which has been used for update option.",
+    "context": "",
+    "timestamp": "01:43:03",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "While creating api end point the argument in our case is user_id as dictonary , so argumwnt as dict , this is the Fastapi requirement ???",
+    "response": "So we are going to start with the class. So, till then, just wait. I'm looking at your chat. So… Good morning, everyone, and happy Sunday to all of you. Yeah, shall we start with the class? Yes? Okay, fine. So, uh, yesterday we were talking about an API, so those who have not joined my today's class, so you can try to go through a lecture. So, lectures are already available inside your dashboard.",
+    "context": "",
+    "timestamp": "00:43:17",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "how much score is good?",
+    "response": "Okay, so self-estart, guys. Everyone, yeah, good morning, good morning, Aman Bahava, Mustafa, Amr Indra. Okay, so Arif, good morning. Sarek, Abhisheikh, Melind, everyone. Good morning, good morning, everyone. Good morning, and welcome to lecture.",
+    "context": "",
+    "timestamp": "00:49:44",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "what model is best for speech to text?",
+    "response": "The core philosophy, a core logic behind an API, that what technically a meaning of an API is. We have used, basically, a curl command, and we were able to test our API. Now, today, so what we are going to do, so today we are going to extend our same lecture, and there are two more methods, a popular one. One is a put method, which has been used for update option.",
+    "context": "",
+    "timestamp": "02:09:01",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "What is Claude?",
+    "response": "https:windsurf.com",
+    "context": "",
+    "timestamp": "01:14:05",
+    "source": "chat_qa",
+    "quality_score": 0.8
+  },
+  {
+    "instruction": "If I transition from app development to generative AI, will my previous experience still be considered, or will I be treated as a fresher?",
+    "response": "Uh, after this discussion, so I'm going to unmute you. And, uh, where you will be able to ask any kind of a question, and this is the pattern that we are going to follow in each and every classes. Yeah? So just wait for a couple of more minutes so that all of us can join, and then, uh… I'm going to start my today's lecture, and uh… let me make it live on YouTube as well. Just today's lecture, not from tomorrow, so…",
+    "context": "",
+    "timestamp": "01:06:28",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "sir what is 404 Not found error",
+    "response": "from fastapi import FastAPI",
+    "context": "",
+    "timestamp": "00:38:44",
+    "source": "chat_qa",
+    "quality_score": 0.8
+  },
+  {
+    "instruction": "Sir, can i ask question now?",
+    "response": "Uh, attendees can chat with everyone. Yeah, so now it's enabled. Now you can chat. Uh, after this discussion, so I'm going to unmute you. And, uh, where you will be able to ask any kind of a question, and this is the pattern that we are going to follow in each and every classes.",
+    "context": "",
+    "timestamp": "01:02:44",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "what is the purpose of uvicorn here ?",
+    "response": "https:755ec9d8e816.ngrok-free.appsudhanshukumarxyz?a4b5",
+    "context": "",
+    "timestamp": "01:11:49",
+    "source": "chat_qa",
+    "quality_score": 0.8
+  },
+  {
+    "instruction": " for new line or for escape sequence for  quotes?",
+    "response": "Output at the end of the day. So, I think this is a new model which team has changed recently. Api, just try to import. Fast API. So, Fast API Capital. So, just try to import this, Fast API. Just a first line.",
+    "context": "",
+    "timestamp": "01:58:14",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Where is the multiply method?",
+    "response": "And, uh, model we will be able to access just with the help of what? Just with the help of API. And again, this is where API, again, comes into a picture. Uh, so API should not look like a black box for all of you, and that is the reason, so we will try to understand this concept. It is going to transfer our money from ICICI to SDFC. So, basically, ICICI is my bank, where I'm keeping my money, and SDFC is basically your bank, yeah? Sdfc is technically your bank, so where.",
+    "context": "",
+    "timestamp": "03:14:26",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "ok..so is euri basically an aggregator or has EURON tweaked on it as a wrapper ?",
+    "response": "Okay, fine guys, so, uh, welcome to class. We are going to start in some time, so it's a first class, so we are not going to talk about anything technical in today's class, so basically, we are going to… talk about, uh, overall structure of the classes, what we are going to do, plus your own ecosystem, and many more things, and then… Uh… would it be on YouTube? No, not at all. So it's not going to be on YouTube. Basically, just, like, I have made it live for today, not from tomorrow.",
+    "context": "",
+    "timestamp": "00:31:54",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "what is the need of this 1536 dimension? why we need it",
+    "response": "So, does deep learning and LP is required for this class, as I mentioned in the roadmap. So, if you're going ahead with a full-stack data science, and then if you are coming, like, for this generative AI, then obviously deep learning and LP is required. Otherwise, uh, it's not required. So, we have made it, like, independent of each other. Uh, so that you don't have to go anywhere for a chat or for any… your… any of your AI need. Plus, uh.",
+    "context": "",
+    "timestamp": "01:10:55",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "Explain tools in the context of generative AI",
+    "response": "Yeah, maybe some people are facing an issue, because maybe they are new to a platform, it happens for a couple of initial classes, but uh Yeah. So, fine, lets get started, guys, everyone. So, just try to open up a system. Yesterday, we had a lot of discussion with respect to our system, so let me tell you one thing very clearly. A major framework. Framework, intro, just intro. So, Im not going to go in depth, because for Going into a depth, its already a part of your soul labor. So, Im just going to introduce a major framework, and Im going to tell you a reason that, okay, so this framework we are going to use it for this particular reason, or that particular reason. So that you will be aware about these framework, at least with respect to a name. So, Im not expecting that you should, like, get a mastery with respect to those frameworks in todays class. Most of the libraries or the frameworks that you are going to use inside a class, or even inside the industry. So, 3.13 is not that compatible, and 3.14, they have just pre-released, so its not stable at all. So many times, not just for today. Even going forward, so Im going to use this particular option. So, this is the option that you will be able to find out, called as extension. Now, what it does, so basically, there are so many tools, there are so many plugins, uh, people have created. My mouse cursor, right? So just look at my let me, uh Use my yeah. So I think you are able to see my mouse cursor with the red dot. So, Ill go here. Follow my mouse cursor. So, Ill go here. Right? Everything will be executed inside the browser. So even over here, you can do 1 plus 1, and then you are going you can try to execute it. Now, once you will try to hit execute, it will show you, um, like, a dot dot dot here. Just follow my mouse cursor. On Gulab, yeah? Okay, so using a cursor ID for everything, I hope its fine. Okay, coming to that point as well. Even from a Google, you will be able to find out, but yeah, cursor is fire is, yes, got it. There is fire crawl, there is a Firebase yeah, its a Firebase, basically. Uh, so, uh, here, uh, you will be able to find out a cursor, one of the most popular one. Plus, cursor is giving you, even when surf is giving you some free tier, so you can do an experimentation. So, do a very simple thing, guys. Download, yeah? Download for Windows, if Im using a Windows machine, if you are using a Mac machine. So, this is a cursor. Open up. Download and install. Now, this cursor. Is going to help you out directly, without even, like, asking Yuri or ChatGPT or Gemini. This cursor is going to help you out directly to, you know. A lot of agents, lot of wrapper, they have built it on their own. Thats the reason its working in that way, right? Okay, so here, open up a cursor, guys. Now, Ill go to File. Click, click. This panel. Just follow my mouse cursor, red dot, yeah, red dot. Travel planner application, okay? People, now theyre giving, like. Dial plan, face recognition, your own platform no, your own platform is the wrong way. Like, see, the very big one, it will not be able to generate anyhow. Which Im trying to build, and I literally have no idea that what kind of a feature I should do, uh, what feature I should not do, and people have given me many, like, options, right? Uh, many options, many platforms to build. Competitor comparison as well, that how their platform looks like, what theyre providing, what theyre not providing. How we have integrated cursor with VS. No, Cursor has given you the ID, so we have not integrated it, we have just downloaded the cursor from cursor.com. So there is no installation, no download is required. Its working. And here is my cursor. See how hard it is working for me. Ill be looking for all this tools. Now, based on my experience, right, I have seen that with other tools, so I will be doing the same thing over there. And my cursor is, like, working very hard, so good user experience. For using a cursor, do we need to log in? Yeah, I think after some time, right, you will end up exhausting your free quota. Which is very common across all the platforms, right? Whatever platform youre going to create. Uh, so it is able to create the entire sign-up. It will be able to attach to my DB, and then finally, Ill test it, Ill try to add see, this is the basic feature that it has built. Its not a very advanced feature, right? In a real time, when you will go. Give me some homework. I will not give you homework now. Homework will come when Ill start discussing your framework. Attaching our tools to it, adding our memories to it, right? And solving and doing some sort of automation. Uh, for example, like, uh 5 new tools, you will be able to understand. Which Im using, which cursor you have seen is using, which Windows Office hes using, and which the entire world is eventually using. So its not too much, it looks like too much. So basically, they have they have okay, so basically, in cursor, what they have done, and even you can do it, so basically, they have developed their own extension, so cursor, this interface that you are able to see, right? You dont ever do anything, just download the cursor, give a prompt, it will start generating. Okay, so is there any, like, cloud-based, uh, this cursor? Where we can, like, for one hour or one day, we can use. No, there is no cloud-based cursor. Even Windows Surf is not a cloud-based. Firebase is a cloud-based. So, I have shown you the Firebase, right? Firebase Studio. So Firebase Studio is basically a cloud base, but not cursor, not WindServe. Very true, arent you? Uh, Sudan, so I have some couple of doubts from the cursor, right? You have, uh given the multiple option, cursor, wind surp, or something. Okay. Okay, no, no, do we need to ask any special permission before using the tools are done. Every difference. Okay, okay. Then, next thing for that, right, which you have three tools, right? Which one can we go get with that? Because instead of avoiding the multiple things. The prior waste today. Cursor, right? Yeah. No, Ill simply yeah, simple, Ill suggest, go with Karsal. Yes, for now. For now, go with cursor. Simple. Right? Because I know there are, like, so many tools, so many distractions, everything, right? Uh, just with cursor, simple. Yeah. Okay, so basically, like, there is a in a cursor, when you will come, so let me close all of these things. Where is the cursor setting option? Which one did you click for the cursor setting? Uh, second of all, its not required. We have a cloud platform, and as long as you can use that same laptop, use it. Once. That I cant that I cant say. It depends company to company, interview to interview. If someone is taking an interview just on a framework, just on a because they will mention it, they will mention it. So thats the reason its good to have the entire fundamentals revised, at least. But the problem with those people are, you will never see those people on those platforms, because they will never go viral. What coexistences last multiple decades, and both will coexist even for a next generation C. There are people who have whose buildings cursor, right? The cursor where, like, we are able to create the entire software, right? And still, there are some people who is trying to create a portfolio beside, or maybe theyre trying to solve some of the payment gateway problem, or something like that. Yeah? So, both kind of a people. See, the people who are building a cursor, right, obviously, uh, like, they know a lot, they have a lot of experience, they are way more intelligent, they have solved so many problems, then only they are able to reach out, even theyre human. No, no, no, I never run I never ran that in Firebase, actually. So, basically, see Uh, when I have executed in cursor, so it is giving me a end point in my local host, right? Filebase was online, right? See, at the end of the day, I have just asked it to execute it and show me the final. And in this cursor, like, initially, as per the initial prompt, you have given, like. For a specific purpose. Getting my point? So, inside a cursor, when I say there is an agent, so there are multiple agent systems they are using it. So, some agent which will do a research, some agent which will do a search, some agent which will try to invoke your. Simple. So, the cursor is doing the exact same thing. Ill just remind me, like, next week itself, Ill do a demo of Copilot. The way I have done the demo of this cursor, right? Okay, cool. Because we dont, yeah, we dont have the platform, practical platform to export it, so most of the material. Uh, hello sir, am I audible? Yeah, so in this course, youll be, uh taking any Cloud platforms, like Azure, Google, or Well be interacting with them. Cloud cloud-wise AWS, majority of times, Ill be using AWS, and for, like, GPUs, paper space kind of platform. For free cloud platform deployment, a basic one. Advanced one, like, where I will be creating, like, an entire end-to-end infrastructure pipeline, that will be AWS.",
+    "context": "",
+    "timestamp": "00:13:53.000",
+    "source": "instructional",
+    "quality_score": 0.6
+  },
+  {
+    "instruction": "Generalist means sir who has wide knowledge but not depth. Little bit of prompt, little bit of model details, development",
+    "response": "Maniz is saying, what… what you're saying, Maniz? As long as I joined from USA due to time concern, I was not able to join a study class. Uh, not an issue. Uh, it's fine, so I have already uploaded the recording. Okay, so, uh, can you plan this in progress? So, see, so once you say yes, right, so you keep on getting a demand that, okay, do this, do that everywhere, but yeah, practically it's not possible.",
+    "context": "",
+    "timestamp": "02:46:02",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Sir, if one can create Agents so, could it replace Developers at mass level as companies can think of get work from 1 Developer instead of 3 Developers?",
+    "response": "And load my meetup Kia Jai. Yes, I hear. Bangalorem, I can do a… we were, like, doing a lot of hackathons and, uh, a lot of big meetups. In Bangalore, so… I can, I can plan, because, uh… Bangalore is a place where I stay, so it's very convenient for me to organize such things.",
+    "context": "",
+    "timestamp": "00:03:03",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Sir how to host model",
+    "response": "Not fun to model. And, uh, I was writing a lot of code, and I was doing a lot of things with respect to SAP, so… there are multiple models in SAP.",
+    "context": "",
+    "timestamp": "01:23:38",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "sir in you product which tech stack u are used????",
+    "response": "Okay, everyone, so good morning. I think I'm audible and visible to all of you. Uh, so we are going to start a class in, uh, next, uh, 2-3 minutes, yeah? So it's 9.03, so maybe by 9.05, 9.06. So we are going to start with the class. So, till then, just wait. I'm looking at your chat. So… Good morning, everyone, and happy Sunday to all of you.",
+    "context": "",
+    "timestamp": "02:14:13",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Can you tell me what is difference between Dictate and voice mode in euri chat?",
+    "response": "Okay, everyone, so good morning. I think I'm audible and visible to all of you. Uh, so we are going to start a class in, uh, next, uh, 2-3 minutes, yeah? So it's 9.03, so maybe by 9.05, 9.06. So we are going to start with the class. So, till then, just wait. I'm looking at your chat. So… Good morning, everyone, and happy Sunday to all of you.",
+    "context": "",
+    "timestamp": "02:20:25",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "Hi, I just want to ask that why batches related to Big Data and MLOPS masters were not continued or they will be continued in the future ?",
+    "response": "Okay, chat option is disabled, so people are saying in a group… is it… it's not disabled. Okay, yeah, yeah, so it is. I'm just changing the settings, so don't worry.",
+    "context": "",
+    "timestamp": "02:05:16",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Hi Sudhanshu, can I go next?",
+    "response": "Uh, attendees can chat with everyone. Yeah, so now it's enabled. Now you can chat. Yeah? So just wait for a couple of more minutes so that all of us can join, and then, uh… I'm going to start my today's lecture, and uh… let me make it live on YouTube as well. Just today's lecture, not from tomorrow, so…",
+    "context": "",
+    "timestamp": "02:40:18",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "What is the fee for the subscription renewal?",
+    "response": "Okay, fine guys, so, uh, welcome to class. We are going to start in some time, so it's a first class, so we are not going to talk about anything technical in today's class, so basically, we are going to… talk about, uh, overall structure of the classes, what we are going to do, plus your own ecosystem, and many more things, and then… And, uh, yeah, so you must be having a raise hand option as well, so we are going to use that option after this live discussion. So, we are… You can raise your hand one by one, I'm going to unmute you, and then you will be able to ask any kind of a question that you have, or whatever question, whatever discussion that you would like to do.",
+    "context": "",
+    "timestamp": "01:19:06",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "is it possible to capture your shared link with the recording , so that who will watch video can also use the same kink",
+    "response": "And load my meetup Kia Jai. Yes, I hear. Bangalorem, I can do a… we were, like, doing a lot of hackathons and, uh, a lot of big meetups. In Bangalore, so… I can, I can plan, because, uh… Bangalore is a place where I stay, so it's very convenient for me to organize such things.",
+    "context": "",
+    "timestamp": "00:31:46",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "So we have covered 2 out of 3 mentioned in the agenda?",
+    "response": "Maniz is saying, what… what you're saying, Maniz? As long as I joined from USA due to time concern, I was not able to join a study class. Uh, not an issue. Uh, it's fine, so I have already uploaded the recording. Wife's hometown. Uh, so okay, fine, guys. So, let's get started. Good morning, everyone, once again. I think it's 9.05, and we all have joined a class.",
+    "context": "",
+    "timestamp": "01:56:24",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "sir how we tackle book we not sentence",
+    "response": "So, does deep learning and LP is required for this class, as I mentioned in the roadmap. So, if you're going ahead with a full-stack data science, and then if you are coming, like, for this generative AI, then obviously deep learning and LP is required. Otherwise, uh, it's not required. So, we have made it, like, independent of each other. Uh, good morning, sir. A small question, how Yuri is different from Popexity? Uh, so yeah, Popxlity is also giving you a multiple model access, and Major League Popacility is trying to solve a Google search problem, and here, so we are trying to.",
+    "context": "",
+    "timestamp": "01:50:07",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Explain career in the context of generative AI",
+    "response": "So, fine, salary start, guys, are practical. Uh, in a group, I can see some message, but yeah, fine, my team is handling it, so they will handle. So guys, have you tried Uri yesterday? Yeah, and how was your experience, by the way? Those who are new. So, it will take time, maybe, like, a 15-20 minute of time sometimes. Sometimes it takes even a for a small project, I would say. Sometime, uh, for me, from my personal experience, it takes even an hour, maybe sometimes 2 hours of time, because it will give you a bug, maybe. Okay, so Firebase Studio is taking a lot of time. So, bad user experience, by the way. I usually read those books. So I was kind of a, like, an experienced self-learner, uh, since beginning. I was not a very disciplined student in terms of, you know, going to a school, doing all the homework, attending all those exams. In my last, like, 11-year career, and even before. Base. If not a job, can I make, like, any kind of application, or is the better for me. I have a PBS experience of the Java. Mm-hmm. Okay, okay. So, see, uh, job-wise, if Ill say, so there are enough jobs, right? Ill never say that, and job is increasing. Yes, there was some adjustment. Which industry is going on, and uh You must have seen in our news that people are doing this hiring and firing, all those games. So thats the first part, job is there. Second part, as you have asked, that can you build something? So, yeah, as you have mentioned, that you are coming from Java background, and you have some tech background. Thank you. Yeah, thats my concern. At least if I dont, like, hit the job or something else, at least make something, and, like, make some freelancing or or at least one satisfaction. Thats what I want after this call. Right? So, if you are building. Believe me, your level of experience, the kind of a value that you will be able to. It will not create a hurdle for you, I would say, right? But, like I have mentioned, that, uh, in an industry, many things will keep on coming. Its not going to stop now, and not even maybe after, like, a couple of years. It is going to stop. I always suggest that build our fundamentals. But, yeah, if you would like to join our industry, just a general industry. Okay. So, and what will be the, like, role of job, like, GenA developer, sir? Is it, like, do we need to know the UI and the backend things? Okay, no, no, my question is just, like, a DL concept regarding the RNN are required in the job, miss. Thats what Im saying. Yes, sir, uh, you just delayed on that online testing, but as a tester, Im having 6 years of experience into this industry. Uh, the testing is not a job. You cant go and get a job on that certificate, but if college is giving you a certificate, someone will validate that, okay, fine, you have done a proper graduation. Hi, sir. Um, so basically, my question is related to, um, more in terms of the, you know, career opportunities. Nothing specific to this. So my concern is that Im not from a computer science background. Im from a mechanical engineering background, but I entered into the software industry with the help of testing. So I did testing for some time, and then I moved to solutions engineer. So, I have 3 more years of experience, thats it. Right? And obviously, there will be an architect in your team, so who must be aware about all of these things, maybe based on his experience, his or experience, or maybe based on the exploration. And then you will get more and more experience. So this is how we all used to evolve in our career. This is what we all have evolved, and person who is working in a Google, so when that person has born and brought up. Not at all, not at all. In our IT industry itself, 95 people are from non-computer science backgrounds. Uh, something, some, some, uh, industry-level experience that what they have felt, or what they have experienced, I think that might add more knowledge, because we are having very Okay, okay. Yes, Valencia. So, uh, the industry level, like, uh, so since Im working on capabilities, so there is a lot of things coming into the picture, like, uh, everyone trying to explore and generate things. All right, uh, you dont need, like, a 10,000 job, you just need only one, right? That is not God has given experience. So its fine, like, a workaround will be good. Just try to, like, uh, do it. Get into a job, and then you will learn a lot. Learning is not going to end till you Until you, like, retire, right? So Okay, sir. So, basically, whatever is in this batch, the tech stack will be become so I will be able to transition my career, right? Those things are not a regular basis. That is the only thing which helps a lot of people, and this is something which has helped so many people in the past, as per my experience. Okay, so so I have done my salary 3X from that time, yeah, in 4 years. What are your total, total year of experience? Now? With my Uh, totally see, if I include my BPO experience, it will be around Total, it will be around 16 16, 17 years. No, yeah, total, total, yeah, total. And I think, I think you can target. See, BPO, you must have done in your early stage of a career for 2-3 years, or whatever, right? So, no one will even do a BGV for that, dont worry. People do a BGV for, like, last two, three companies, max 2 max. So dont worry about, like, your initial of initial job, yeah. Now, coming to the architecture architect role. So, uh, the easiest way to correct the architect role, I would say, take your time, maybe for 6 months or 9 months, uh, involve your team, maybe, like, a college colleague, whomever you want.",
+    "context": "",
+    "timestamp": "00:12:53.000",
+    "source": "instructional",
+    "quality_score": 0.6
+  },
+  {
+    "instruction": "Sudhanshu Sir could you please add last assignment on resource section",
+    "response": "Yeah? Everyone? Class, start honeepa, chat, disable Kardina, please. Yes, for sure. So, does deep learning and LP is required for this class, as I mentioned in the roadmap. So, if you're going ahead with a full-stack data science, and then if you are coming, like, for this generative AI, then obviously deep learning and LP is required. Otherwise, uh, it's not required. So, we have made it, like, independent of each other.",
+    "context": "",
+    "timestamp": "03:54:51",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "sir , will you tech flask also?",
+    "response": "Okay, fine everyone, so good morning, and happy Rakshabandhan to all of you. So, it's, uh, Rakshabandhan in India today. Uh, first of all, we'll try to discuss an API, a concept of API in theoretical term, and then we will try to.",
+    "context": "",
+    "timestamp": "02:15:15",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "do we need to delete this deployment after our testing so I can save our credits in cloud ?",
+    "response": "So we are going to start with the class. So, till then, just wait. I'm looking at your chat. So… Good morning, everyone, and happy Sunday to all of you. Yeah, shall we start with the class? Yes? Okay, fine. So, uh, yesterday we were talking about an API, so those who have not joined my today's class, so you can try to go through a lecture. So, lectures are already available inside your dashboard.",
+    "context": "",
+    "timestamp": "01:46:20",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "what is the diff bw docs and redoc?",
+    "response": "https:755ec9d8e816.ngrok-free.appsudhanshukumarxyz?a4b5",
+    "context": "",
+    "timestamp": "01:17:34",
+    "source": "chat_qa",
+    "quality_score": 0.8
+  },
+  {
+    "instruction": "where to get dataset?",
+    "response": "Uh, after this discussion, so I'm going to unmute you. And, uh, where you will be able to ask any kind of a question, and this is the pattern that we are going to follow in each and every classes. Uh, easily. And, uh, you will be having a screen sharing option as well. And, uh, I have an option from my side, so where I can even take control of your screen, and if I have to do anything in your screen.",
+    "context": "",
+    "timestamp": "01:03:09",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "Just wanted to know if we are going to cover reinforcement techniques such as rlhf and rlvr in this course?",
+    "response": "Okay, chat option is disabled, so people are saying in a group… is it… it's not disabled. Okay, yeah, yeah, so it is. I'm just changing the settings, so don't worry.",
+    "context": "",
+    "timestamp": "01:37:25",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "who is sharing the screen , go to API_EXAMPLE by cd API_EXAMPLE and then try uvicorn test:app --reload",
+    "response": "Okay, fine everyone, so good morning, and happy Rakshabandhan to all of you. So, it's, uh, Rakshabandhan in India today. Uh, first of all, we'll try to discuss an API, a concept of API in theoretical term, and then we will try to.",
+    "context": "",
+    "timestamp": "02:36:31",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "why during searching we have not done faiss.IndexFlatIPd?",
+    "response": "Now, so those who have missed studies class, so, uh, just advice, so please try to, like, go through this, today's class. I have already, like, uploaded the videos inside your dashboard. And a material. I have not given, like, any kind of assignment in my studies class, but yeah, so please try to go through a video. I think that is going to help you out a lot.",
+    "context": "",
+    "timestamp": "01:49:26",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "can you provide industry level project like 5 yr exp",
+    "response": "Uh, attendees can chat with everyone. Yeah, so now it's enabled. Now you can chat. Okay, fine guys, so, uh, welcome to class. We are going to start in some time, so it's a first class, so we are not going to talk about anything technical in today's class, so basically, we are going to… talk about, uh, overall structure of the classes, what we are going to do, plus your own ecosystem, and many more things, and then…",
+    "context": "",
+    "timestamp": "00:21:38",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "why during searching we have not done faiss.IndexFlatIPd?",
+    "response": "Now, so those who have missed studies class, so, uh, just advice, so please try to, like, go through this, today's class. I have already, like, uploaded the videos inside your dashboard. And a material. I have not given, like, any kind of assignment in my studies class, but yeah, so please try to go through a video. I think that is going to help you out a lot.",
+    "context": "",
+    "timestamp": "02:31:02",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "sir pls let us know what will be covered in next class so we can come read something about it",
+    "response": "And load my meetup Kia Jai. Yes, I hear. Bangalorem, I can do a… we were, like, doing a lot of hackathons and, uh, a lot of big meetups. In Bangalore, so… I can, I can plan, because, uh… Bangalore is a place where I stay, so it's very convenient for me to organize such things.",
+    "context": "",
+    "timestamp": "01:55:44",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  },
+  {
+    "instruction": "how to check whether Jupyter is installed or not",
+    "response": "Maniz is saying, what… what you're saying, Maniz? As long as I joined from USA due to time concern, I was not able to join a study class. Uh, not an issue. Uh, it's fine, so I have already uploaded the recording. Okay, so, uh, can you plan this in progress? So, see, so once you say yes, right, so you keep on getting a demand that, okay, do this, do that everywhere, but yeah, practically it's not possible.",
+    "context": "",
+    "timestamp": "00:44:31",
+    "source": "transcript_qa",
+    "quality_score": 1.0
+  },
+  {
+    "instruction": "Explain generative_ai in the context of generative AI",
+    "response": "So, does deep learning and LP is required for this class, as I mentioned in the roadmap. So, if youre going ahead with a full-stack data science, and then if you are coming, like, for this generative AI, then obviously deep learning and LP is required. Otherwise, uh, its not required. So, we have made it, like, independent of each other. Uh, give you a multiple, again, LLM access, and we are trying to solve almost a similar kind of a problem. Uh, so that you dont have to go anywhere for a chat or for any your any of your AI need. Plus, uh. Then You will not be able to fill the gap, simple, yeah? So, only Behook parties remaining challenge was awesome. Thats amazing, yeah. So solve it, solve the hook. So Behook is also a kind of an API, so where you are sending a POST request, uh, at some, like, uh, triggers, basically, or whenever you are observing some sort of an event, so its not very different from the API. In terms of our definitions, so yeah, its different, but yes, in terms of a. Yeah, so that we all can chat. Okay, so now, lets get started, guys, and like I said, so today I will be talking about, uh, vector database. Now. Uh, it doesnt matter which application you are going to build, maybe a BIB application, maybe a mobile application, maybe a AI ML kind of application, you are going to build. We are going to introduce our new kind of a database in a generative AI, and that database is called as a vector database. Uh, we have, uh, like, uh. Hbs, by the way, so key value pair. So, we have a lot of NoSQL kind, or new 4J, right? So, we had a lot of NoSQL kind of databases. Now, so when this generative AI becoming, like, became popular in last, like, 3 years. Where we are going to use that vector DB in a generative AI application, or maybe in any other application apart from generative AI. Yeah, I was just trying to set the context, by the way, fine? So, there was a SQL DB, there was a NoSQL kind of a DB, and there is a vector DB, so in case of generative AI application. In general, so we are going to use a vector database. Now, well try to explain you. Well try to explain you that, uh how internally these vector database is going to work. What is meaning of a vector, by the way? So, well try to understand that as well. And then, obviously, I will be able to do a comparison. So, maybe someone has, like, a written aid, so I can say that, that, okay, so 10 is greater than 8. And Im just trying to do the comparison with respect to the magnitude over here. This is my origin. So, here we have 1, here we have 2, here we have 3. Again, we have 1, again we have 2, and again, we have 3 over here. Right? Wherever we have a magnitude, as well as we have a direction. So, in some direction, we are moving, right? So, when I have said, like, 1, so you cant move in this direction. So, you have to move only in this direction, because this is the direction of 1 comma 1. Right? Three-dimensional data. So, I need x-axis, I need y-axis. As well as I need a JED axis somewhere. So, I need a JIT axis if I have to represent this data in certain plane, right? In a 3D plane, if I have to represent this data. J1 and maybe A1, yeah? So, again, this is basically a 4D dataset. Uh, in case of generative AI, right? In case of generative AI, we will end up dealing with lots of unstructured data, or you can say that we will end up dealing with lots of kind of a data. Or maybe such kind of a lines, or maybe a prompt, right? So, we try to write a prompt just like a plain English, and the beauty of generative AI is. And again, on a low label, so it is just going to understand 0 and 1. And whenever we talk about a computer, the computer that we are using as of now. At the end of the day, it will be able to do a mathematical calculation, but it will never be able to understand these words, this alphabets. Even though we try to give input as alphabet, but again. Final result. Now. No. So here, like I said, so in case of a generative AI, majority of time, not majority, I would say 99.9 of the time, you will be dealing with this kind of a sentences, right? You will be dealing with this kind of a. Light into a numerical format. Now, once my dataset is available into a vector format. So again, I can try to maybe do a mapping between this and this, or maybe this and this, and based on the angle, I will be able to say that, okay, so which one is near to which one? So, this is where the similarity search comes into a picture. And, uh, again. And, uh, again, so, what is a basic definition of, uh, matching between a data? Now, over there, so we try to do a key-value pair mapping, or based on the hashing, so we were trying to store our data, and whenever we try to do a search, so based on the index mapping, or based on the hashing, that it will be able to find out. It was trying to give me a result. Then your NoSQL-based similarity search or SQL-based similarity search is going to fail, and then you have to adopt this particular approach. So here we have a sentence, right? My name is Sudhanshu, okay? I have a simple and plain sentence over here. What I will be doing over here, so I will be using a transformer. I will be using a pre-trained model, which has been trained on a Hughes Corpus, which has been trained on a. So, here the main agenda was not to do just a similarity search. See, I could have done a similarity search even in case of a MongoDB, even in case of a document, right? That is possible. Conversion of the data. From one state to another state, means this, uh, English, plain English state to the numerical. So based on that, so we are going to find out our cosine similarity, and then again, if value is coming closer to 1, highly similar, value is coming closer to 0, dissimilar. Now, what is this vector? So, in case of generative AI, or in case of my dataset. So how we are going to come to this particular stage? Well see. Like I said, so we are going to use a transformer model, or we are going to use kind of a model, which is going to give me a final vector, or maybe an embeddings. But here, right? So here we have a cosine similarity formula. Now, my question was again same. So, again, I believe we all able we all understand that what is the meaning of Euclidean distances, and how do we find out. So again, this is going to be a parameter where I will be able to measure a similarity between a data. Right? Hybrid approach, combination of both. But yeah, majority of the databases are trying to use a cosine similarity. Okay, so we are, we are now able to understand that how cosine simulatic calculation has been done. And again, from an interview perspective. People are going to ask you a question. That, can you please explain me a cosine similarity, right? And how this calculation happens. Although the calculation is very simple, but yeah, so we tend to forget. Your sentences into a numerical space, into a vector space. You have to make sure that you are using a model which is having a most of the knowledges, or which has been trained on a huge corpus, on a huge amount of the. V4, QUEN3 embeddings, 0.6 billion parameter. So, quen is, again, one of the famous series, right? Somewhere you will be able to see it, or maybe go for the search, right? Go for the search. So you will be able to find out not just one or two models, but like I said, so you will be able to find out thousands, thousands of models that people have trained, and they have released its weight. That, okay, go ahead, use those models. Right? Theres no doubt at all. Recently, they have even released ChatGPT OSS20B and 120 billion parameter for our text generation, right? So, which was, again, one of the. Yes? Ramesh Kumar is saying that not getting a calculation part. Okay, well, not an issue, Ill try to repeat it once again. Now here, so, like I said, you will be able to find out so many embedding models. So, lets try to search one of the embedding models. So, Im going to search QUEN3 embedding 8 billion parameter model. So, this model is coming from OpenAI itself. And what is the total context length it generates? 1536. So, Ill show you that, Ill show you that. Again and again, so many times, we will end up using an API, or maybe we will end up building an API. So, here is my endpoint, right? Here is my endpoint. Now, here, authorization-wise. How I will be able to get my token? Again, very simple. So, I can go to the API key. Right? Payload-wise, so we are trying to use this particular model, text embedding 3 is small, from our OpenAI itself, we have hosted, so we are going to use this particular model. Yes, everyone? Yep. Share the code. Code is already available, by the way, guys. Code is already available here inside a code example. So if youll click over here. And come down, text embedding and similarity, you will be able to find out. So code is already available, you just have to replace your static. Uh, so OpenAI model which we are using inside a URI. Now, anything this is the plane, right? Plane means? So maybe, like, uh Plain simply means that that Lets suppose this is the copy, right? So this is this is trying to represent my 2DS space, so any dot over here. To represent it, and I need 2 coordinates to represent this one. Now, so here we have lets suppose four coordinate. Again, so 4 coordinate, you cant visualize. See, 1536 is a model output dimension, so whenever we talk about a generative AI. So, here, like I said, even inside a hugging Face, you will be able to find out not just one model, but a thousands of models. Yeah, thousands of models you will be able to find out. Im just trying to show you guys that how we are going to use some of the open source model, which is widely available to all of us. They always give you a sample code. Again, sample code is nothing. Every time you will be able to find out that they are trying to call a sentence transformer. Okay, so enable for repo, but HFX D failing, falling back to a regular HTTP download. Okay, its a warning. So just wait for some time, guys. So Im able to use even an open source model, a model which is, like, widely available over a hugging face. Into our numerical space, into a vector space. By using a URI API, part number 1, and without using a URI API. So lets suppose Uri API is not available to me. No issue at all. Its completely fine, right? So, I have tons of model available outside. I can try to use those models, and I can try to convert my dataset into a vector space. And this is something that we all can try to do it. I believe code is available, so this is a code which I have pinged. To all of you, yeah? So, again, I have pinged you this code, guys, by the way. Class 4, gen. Ai. And going to a start. Class for Gen AI. Interview. Fine? Interview abrasion. From a skill learn.metrics pairwise, you will be able to find out a direct function as a cosine similarity. And this one. So, lets see. So, what is the similarity? It is going to give it to me. So, this is my sentence number 3, right? Sentence number 3 is available at 012. Technically, I will end up getting a vector. Right? I will end up getting a vector. Once I have a vector, once my data set is available in this form. So whenever we will be trying to, like, study langchain, Llama Index, Langgraph. Through AI, wherever well be doing a tool calling, or maybe well be end up doing maybe, uh Uh, like, an agent building. You are trying to use a generative model. Right? Whether you are using Quinn or whether you are using a Yuri API, Open3 small model, right? You are using a generative model. Generative model gives me a different result and gives you a different result. Obviously, there will be a similarity between my and you, if we are using the same model. Because its a generative model. How and where I will be able to learn the entire transformer architecture. So, if you will go to my previous generative AI NLP class, right, so you will be able to find out that I have explained the complete research paper called as Attention is All You Need. Over there, a transformer architecture, a multi-headed transformer architecture, layer by layer, I have already explained. So maybe that will be a good reference point for all of you, so we are in detail, everything has been explained. No. A reason is very simple. Its thats the reason its called as generative, right? Generative model. Generative means? Similarly, so the model that you are using over here, the embedding model, its also a generative model, right? What is the main agenda of this class? A vector database. So, in case of a SQL system, we try to create a table, right? And in case of a in tables, we try to insert the data. In case of NoSQL, document, technically a JSON format, you can say, that is called as document key-value pair, right? So, this data, lets imagine, this data is available in my. Vectordb, yes? This data set is available in my vector databases. Okay, thats cool. This was my raw data set. Now, user has fired a query, yeah? User has fired a query. So, whenever user has fired, this is the query, and based on the query, you have to extract a relevant output, a relevant answer, which is available inside your. Vectordb, which is already available inside your VectorDB. So, here, first of all, well try to convert my query into a embeddings by using an exact same method. This is my embedding. This is my embedding. So now I have an embedding available for a query. Yeah? I have so many documents out there. Now, means all of this dataset is available inside my database. Yeah? Is it making sense? Okay. Now, so this is something which will internally happen inside a DB, again and again and again. So whenever you are going to fire a query, you are going to store the data. So, again, now lets come to the use case-wise. Yeah? My data, because ChatGPT will not be having, or any other AI model, will not be having any idea about the private data, right? Your private data. So, what is going inside your finances, what is going inside your HR department, what kind of a notes that you have taken. Facebook AI similarity as such. One vector database, ChromaDB. Another vector database, Pinecone. Yeah? Uh, nowadays, even MongoDB have started giving you a vector so nowadays, almost every vendor, right, every database provider are, like, a Giving you a vector database facilities, but these are some of the famous ones. Facebook AI Similarity Search, and then Pinecone, ChromaDB, Waviate, Quadrant. And again, Im recording one more video, so maybe you can wait for, like, a couple of days. So I have already explained that. Uh Generative AI with NLP. Yeah, this one, an agentic AI fine-tuning. So, here, if youll go, this was my previous, like, live classes. Through AI, the SQL power, memory LM application, vector embedding Of, I think, 2 hours, and I have explained each and everything. How to build a GPT from the scratch. It means how to train your own model. Heres a does Uri API allow a tool access? I wanted to enable the tool functionality to build, uh, identic AI Like, how open it right? Yeah, it provides, actually, a tool access, by the way. And we have already released the SDK for that. Okay, so this is it, guys. So, this is it from my todays class, by the way. Tomorrow, I think I have already set the agenda. So, based on the same fundamental that I have discussed today. So tomorrow, Im going to show you an example with respect to a Facebook AI Similarity Search, a pinecone Babyt, because those implementations are not at all tough. Its a one single line of code. If you are able to understand everything from todays class, right, then it will be very, very, very, very easy. If youre not able to understand, so please go through a lecture once again. Like I said, so some of the installation we are going to do in our local system, and some of those vector databases we will end up using from a. Today, Im making announcement once again. Tomorrow, once again, Ill make an announcement, and even Ill ping you in a even I have pinged in a group last week, but Ill ping you once again, right? So, its my planned leave, and Im telling you beforehand. Now, 14 days before, I have already told you, again, Im giving you a reminder that Im on leave. You will not miss the class. Yeah? Assignment, there is no assignment for today. Im just waiting for all of you to complete a challenge which I have given you last week itself. That challenges are already available inside your dashboard. I have also pinned you those challenges inside your group. So, first, complete that one. Tomorrow, Ill give you the challenge once again. Once, Ill end up discussing VectorDB. So, I have a lot of challenges. A small, small mini project, you can say. So, Im going to give you those mini projects as challenges. Right? It is even able to ask you our follow-up questions. So not just, like, a direct question, no. Even follow-up question, it is able to ask you. Even it is Asking you to do a coding, right? So, and some of my students has given me a feedback, and even there, they have cracked the interview last week itself, right? So they said that, okay, its literally amazing. Thats part number one. Part number two, right? So, obviously, you have to create a resume. So, Resume AI is already available. You can go ahead and you can try to use it. Even though if you dont have an understanding about the whole system, or whole generative AI, its completely fine. It will at least try to, like, give you some sort of a, you know, a memory, so where you will be able to, like, retain maybe 10, but thats okay. Uh, even last time I have taken a generative AI interview bootcamp, I think 3 or 4 months back, uh, interview bootcamp, and many people was able to make a transition since then. From a very, very, very, very scratch. So, you can join this particular batch as well. So, with your own thats the advantage of Euron, that you dont have to go and, you know, uh, buy things again and again and again. Those whos having a doubts, uh, so I think we have a raise hand option. We all know the drill. Yeah, let me lower all the hand first. Okay, so Ive lowered all the hands, now raise the hand. Dsa is required for generative AI. See, irrespective of Geneti BI, data science, machine learning, if you are targeting a product-based company. How we can join a live class of generative AI interview bootcamp. The way you have joined this class, so over there, you will be able to find the link, and then click on the link at that particular time, timing is already mentioned, days are already mentioned. Of videos I have uploaded just for SQL. So, you can go through it in detail. Okay, what do you experience, what is the scope of this course? See, doesnt matter whether you are coming from a .NET or some other development, if you are getting into a Gen AI, obviously there is a chance there is a possibility, and there is a market. Yeah, good morning, sir. So, uh, on a higher level, can you just explain how a centers. Yeah, so basically Im showing you one interface, so which has been used for explaining the transformer, right? So, where. So, as you can see over here, so we have our vectors of, like, a certain dimension. So vectors simply means the vector that we have discussed today, right? Vector discussed today. But yeah, there is a concept called as KQV concept inside a transformer, and if you would like to know more about it, so maybe. Because number of learnable parameters is more. But again, so that is never guaranteed going to give you a guarantee that it is going to be the best model. When Im trying to train this model, so I have given enough epoch, I have basically given, uh, enough. Data, or you can say a context. To this particular model. But lets suppose if user like me and you are trying to train, and I have created a model of maybe an ABM parameter, and then 4BM parameter. The reason is very simple again. So lets suppose. I am Im trying to run through the 8 billion, but maybe my data is not sufficient. Maybe I have not gone through the epochs, maybe I have not done the fine-tuning of the parameters. Uh, GPT-20 billion, like I said, so when you are training a model, so 120 billion means. You have trained your model in a well manner. If you have given enough amount of the data, if you have given enough. I said, okay, one document and 10 lines. Suppose if Im using the text embedding model, the basic .6, which is having 1024 embedding size. No, again, got your question. So youre saying that you are trying to use, basically, this model to do a, like, a conversion at the time of query, maybe you will try to use some different model, and then You will try to. So, basically, you are trying to do an apple-to-orange comparison, which is not preferable at all. Yeah, so link is available, but just go through my lecture once, because There is there is something called as K, there is something called as Q, there is something called as V, there is something called as multi-headed attention, there is something called as positional encoding, when we try to Yeah. So, salary to repair or modify? Its asking me to register again, so this was very confusing. No, no, that is a Zoom link, right? So, in a Zoom link, I think it is Asking you to enter the name and email ID, something like that. Just a basic information it takes. Uh But it has, uh Im already there, means why does it ask again every time you want to join it? Request will be request will be available by default. So, you have to change API key over here. And this question is on vision language model. Remember, you said that it reminds you. Logan? Uh, yeah, yeah, I said that, and I said that that I have asked my team to, you know, uh. So, Ill just ask my team once again, lets see when they do it. Make all the data, your financial data. So, so this LLM, yeah, models, do you think that they will generate. Again, its not like every time in every cases it is going to do a hallucination. Hallucination will happen when you are going for a generation. Fuse or prompt, or maybe geo-sort prompt. This is where RNG comes into picture, right? So lets suppose Im doing RAG, I have my financial document, and what I want, that, okay, so I will use the LLMs, but I will try to use my own vector DB, so where I have stored my original data. So in that situation, it will never hallucinate. The reason is, again, very simple, because before hitting the LLMs, right? So, it goes to a RAG based on your query, it tries to extract the data. Right, and that data will go to the LLM just for the reformatting purpose. It is going to be 100 accurate, because it is not even asking your LLM to generate. How many, uh, tokens have attained 400. In 5 minutes. Okay. So, scrapping-wise, I dont think that you can rely on any of the scrapper which is available in our market 100. Maybe Ill have to re-explore once again. For this one. So basically, you were looking for pairs, right, over there, token pairs you are looking for. You know, yes, yeah, the payers that are increasing in certain amount of time. Dilated one? Okay, is it not visible? Okay, let me share my screen once again. So, basically, this is a chain, and this is the pair that it is returning. Then again, chain Solana, and then pair. So chain osmosis, and then pair. So, again, chain osmosis. Yeah, so Im just, like, pinging this entire file itself into your generative AI group. So, on generative AI. So, I believe we are moving it to the high gear, so well know. Let me let me ping a co-direct. Yeah, now code is available inside of JAD. Ye ha hai. Hmm. Hmm, hmm, hmm. Okay, okay, take it, because some of the application. You have our multiple sentences hai, check it. Toh, yaha par, by default, Java biskender a pass karah, toh, with the help of comma, ki ye sentence alag hai, or ya sentence alag hai. Toh is a particular model kil ye output layer hai, wahapa differentiator, sentence ke bich mein, comma hai, ki bah, ye alag sentenc ya lagi ye lagi, ya lagi, ya lagi. Do you get this cool? Jaise ye vara, list of sentences hai. Take a list of sentences hai. For loop mein, basically, ki, for I in this entire document. For example, agari ko me kulikana, is document ko mere ko iznai yuri keturumin. Okay, get emitting function to merepas yaha para hai, or lets suppose ki get emitting function jo hahe, aapka data leita hai. Document. Document embedding. Document embedding kaya hai. So, documenting mending merpas data hai. Sorry, document manager, right? Take it. Generate embedding function call curling. Kind we generate embedding function mein ko pathata aki wo ingressa hai, toh pala i is equal to this passcarang effect, this passcurring effort, this passcurring effort, this passcarang hai. Differentiate hochuka hai. Ignorant. About the kara, second question for the Yaram. Ah, exactly, exactly to Wahihogana. For example, yaga mirapas buk hai. Buku may be aapko jo data aapar read kar hoge, pore ke puriah book ka. Uska length kha hona chi, uska length itna character hona chi, uska length itna word hona chai, that you are going to define. Model output kita majita hai. Model that I have output 1536. As simple as that. You model the output jo hai, wo humes, lets suppose ki hamne yaha part 2 hajar word ke extendens dal di hai. Model ha mesa uska jo output generate karnega 1536 mehi generi dimension mein. U, same dimension mein usko chai karega represent karne ka, kyogi? Aapar matching karana hai. And then, you will do the comparison. Apka? Okay. Book available, hai, aur humko us nainke book sections push na hai, auru answer us books aanishi. That is your problem statement, right? Process kaoga madat niapro. Ab is book kyandar merepas multiple chapters hai. Maldah multiple, basically, pages hai, auric page kanda, meerpa data available. Page by page, page by page, page by page. Page by page, raw data. Simple. Jho raw data hai available, raw data mau aprening hai, balay PDF seh, balay wo Word document ho ha text document a, merit karang hai. Now, just say hi, yaha parham is data ko read karte hain. So, lets suppose ki hum y chate hain, ki yaha pad jo ek paragraph hai, wo ek sentence bane. Matav asa embedding amuso convert karne. So, 1536 kaham yaha par eigmine menay. Toh ye banjayaga, jige, one by one read karke. A ye saara ka sara embedding hum kayakarang store kar denge apne database. Tami to database kam ka mai ka na. Now, Jabap koshan buhoge. Kit thi ka, explain me, uh like a Newtons principle, or explain me the Archimedes principle, basically, or maybe a Newtons rule. From this particular book. Toh yega agarrega ki Our Lady mere saare ke saare book converted kiske andar hai, embeddings converted hain. Cheek, saaring books jo hai, embeddings. Toh, jabhi aap yaha se queri pucho gaisko. Nearest embedding, ha wok ya hai, matau kansa asa paragraph hai, ya kansa asa page hai, jusko ape store kya wa hai. Joel is queries a match card rah hai. For example, Gabradam Bushake tell me about Newtons principle, right? The concepts are paragraph adjustment, Newtons principle ke bharayan batay, ya, feel ape tell me about a Newtons false principle, or first rule. Take care. Toh, this is how you will solve the problem. Now, coming to the next step, so already, YAM HAMNE project Bahutwar karaya hua hai apone class kyanda to aapko code bhi bina weight kiwe abhi min saktah hai. Kiya? Right? Now, top consata, ta apne wala kichaluya. Lets suppose ki humbling gin hai, miracle na aap top tin doh. Use one. Its a payroll score goes in a language model, go ahead. Aaparan. Language model based. Right. Toh sentence ka meaning tohai ray kaapne sur kya vai, aurusa ki wo aata dura ho. Human-readable Navo. Kepas. Human retail hoga. And isi concept kohan bolte kya. Exactly. Apne wala top 1, right? Toh output toh, by default, aapko jyodega ga ye, wo yahi theega, top one. Yahi denay usko, check hai. Even though hum ko broken melah hai palace. And that is technical RAG. Yeah, bh. Embedding iska hai, meher quality pata hai na. So that I already know. Again, tap poker jaldi pranalah hai, toh ape kang kiji ha baha chess seh hamne record karke pura project huaja karke, realt aji aji aapkar sah, dihatnya aaphug aapk ru ki. Tiger. Recording tha, basically. Cheek hai. Pdf record leh, matla jo medical history hai wo basically ape leh, hai, panche past indiga. Or, basically, Uskoham dal nahy vector database kyandar, aur iska theme ye hai medi chatbot program ki aap, lets suppose ki aap ek Dr. And aap ke lakho patient se. Though, obviously, our subcode database must search karogay uske namse se ushe, jada chaka hai, ki aapka pa se bot type ka hai. Just go south. Past history the book kuchwa aapne aya bataar hai, toh ye walafka. Already available to jaky aap baji kasak tour, nahi karna hai, ta aapki badge ka weight karo. Huhai hai. Rag. Toh, apijo Um, actually, that is Im doing it for some of the company, but that GPU availability is not there in the local system. No, in local in local, maam, it will not be available. Obviously, you cant expect a GPU, like, heavy GPU, right? 24gb, 48GB is fine. But you cant expect, like, an 80GB GPU or H181 in local. It will always be available on a cloud platform. If youre just taking a lot of time in training, it will be reduced. Okay, one more doubt I have is, like, uh, can I, uh, like, train the models, like, uh. Can I retrain the same model, uh, and it has to consider the previous whatever it has trained? Is it possible? Um, turning it to for one-year data. Then, I want the same model to be trained on, uh, next, uh, year data. So, will that override the previous trend, or whatever it has got trained? Then only you say that Ive trained the model, right? Means, you are able to reach out to some relation, right? Some relation. So, some relation between your X and Y. Right? Now, what will be the approach? Extracted the previous weight, this value of MNC, which you can print, right? If you have a model, if you have already trained the model. So, you will be able to extract the value of the parameter, trainable parameter. Right? Now, set that trainable parameter in a beginning itself. Which is called as parameter initialization, or in case of a deep learning, we say weight initialization. So, there is a concept. Where we can start a weight from a random. Right? Lets suppose I dont have any idea. So, obviously, Ill start from the random, and there is something called as we can start a waiting session from a particular parameter, because at the end of the day, its a matrix, right? And that is called as fine-tuning. Yeah. Okay, so next question raised, please go ahead with your question, then, yeah. Uh, I have a basic question, uh, like, uh See, uh, we have seen a lot of embedding models are available in Hugging Face, right? And they were also mentioned the OpenAI is also giving some models, text small 002 ADA, something. Obviously, GPT model has been trained on more amount of the data for more epoch. Accuracy is very, very high, so technically, Ill go ahead with the GPT model, not with the Quinn. So, uh, so basically, you were claiming that it is not based on dimension size, because. So, you mentioned different databases, like, uh, ChromaDB, FireSys, several DBs are available in the market. Exactly, yeah. So, as of now, it is going to perform this calculation with every vector available into our databases. There is an optimization, so where I can go ahead with more indexing, more hashing, which is called as a hybrid approach. So, which will at least try to reduce a search by a certain volume, but. Or even, lets suppose you are not using a Facebook AI similarity search, right? So today, we were able to find out the similarity. So I dont need a database. See, even today, I was able to find the similarity, right? And have I used any kind of a database? No. It was a plain, simple Python code, right? But yeah, in case of a data basis, in case of that packages, they have optimized it a little bit. He just need a database. For example, my team, right? My development team, so they dont understand AI, actually, right? So we were building a job system. Now, in job systems, we were trying to scrap a 50,000 job on a daily basis, and from other sites, a user is going to ask for example, you are the user, so you will go and ask a machine learning, data science, and then you will try to put some. Based on the context, they have used a vector DB. So thats the reason these databases are available, the services, because at the end of the day, its a piece of code which is running in a backend, right? Mm-hmm, mm. So, based on the similarities such again, so based on the mapping, whether this is available or not, so if it is. Coming as 100, right? 100 for most of the record. It simply means that those records are already available, those contexts are already available inside your DB. So, technically, on your system side. Uh, third possibility could be a problem with API interfacing with Abini, but again, that depends upon the internet, because the real-time conversation, so we are sending a packet back-to-back to our system, so where we are doing, uh, inferencing, right? Might have the problem, they may face the problem. So round by round that, okay, fine. So, store, uh, basically take one round, do the checkpointing. Then, again, take one another round. Okay, so the next question is, sir, as you said. Uh, we will store each and every text into embeddings, into our database. So, in storing the database, it will not perform any kind of operations, like. So, sorry, sorry, can you please repeat once again, Arman? I think I was Oh. But yeah, dont worry, I have already included Yuri. So, Yuri will be discussed, that is a very, very good project, a very heavy one, by the way. Again, its not an easy project for any one of us, and that will give you a lot, means literally a lot of idea, and that too, in real, real time. We are not, like, saying a real time for the sake of saying real, no. In a real, real time, because all of you are using it, right? So all of you are using it, Yuri, on a regular, daily basis. Thousands of people are using it on a daily basis. So that is something that will create on a scale. Till domain binding, till hosting domain binding, everything, till, like, a CDN and everything. As of now, we have not released it, so hope you understand. If we release everything, then again, not good for company. Practically, its possible, because its live. We had been able to do it, so we can do it again another time. Past APR is important, uh, for this generative vehicles. See, FastAPI is not important for generative AI or data science or anything, wherever you are building a real-time system. That is important. Whether you are building some application in generative AI, or machine learning, or in big data, or maybe other development, or maybe a blockchain anywhere. And maybe you are supposed to expose your system to the outside world, to the entire world, so that entire world will be able to use your function. So again, API will be required. No, no, Im just asking that how much amount of, uh, first API is required in a generative AI course. Okay, so its required for all the development, not irrespective of generative AI or whatever you are doing. Topic play, not in detail. So, should I watch, uh, Wolf Select Your Series? Which you mentioned gendered TAI with penalties. Part of you and I was only a certical lecture. Obviously, for that, like, we have offerings available only one platform, but as a regular learner, or as a, you know, a first-time learner, I will always suggest to all of you that, first, do one. Nothing, just, just, just, just do that much, and start building the application. See, youre not supposed to practice, like, keep on practicing things again and again and again. Even SQL interview questions, you will be able to find out as a book on a Euron platform, and you already have access of that. Right? Solve those assignments, again, more than enough, so no need to explore here and there, and then start using it in application. Simple. Because that I am a fisher, and Im targeting currently happening for data management to raise questions, and. One of my students, one of my experienced students, by the way. So I have, like, uh, maintained a book out of it. At least. So, we are doing a math, uh As we are affordable, so that is one of the good things, but again, one of the bad things as well for us, at least. No, its pasting in one, yeah. Its pasting in one, no. Again, line by line. You have to install a WSL in Windows, then. Uh, for the development domain application. Uh, SDK AI framework available, models, endpoints. Hmm. So lets suppose Im using this curl. Okay, mainly in single line, uh, command prompt will work, right? A beautiful sunset over the mountain. Sorry, can you please repeat once again? My question is that we have used some OpenAI models for the embeddings, right? Sentence transformer, actually, we have used see, we have used, actually, two things today. One is a URI API. So, Yuri API was trying to provide you an OpenAI model access. Simple, right? Now, once data is available into a DB, then Ill send a query. So, when I send a query, like, even in the SQL, if you are aware about SQL. Okay, so suppose then, again, that if I say in terms of that, when I do the searching and, like, a I wanted to ask some QD, it will go and search from the vector database, and it will send it to the real-time LLM models, like ChatGPT and all those, correct? So, it will search and give you the result. Simple. I mean, like, sending a sending a LLMs is not important, by the way. I mean, like, its not monetary. So, it depends upon my cases. Lets suppose if Im trying to build a. Rephrase it, refine it, and then give me the output. Okay, fine, I can just send the data to the LLMs, which we do into RAG. So, for the embeddings, I can use some OpenAI models or some other models I can use for the embeddings. If I need a raw data, it will give me the raw data, I dont need to go with that. Now, your medical report is maybe 100 pages long. Right? So then you can send those data to whom? To LLM. Say that, okay, fine, summarize it. Now, if doctor would like to give you, maybe, a suggestion, right? So, it will try to fetch your medical record and send it to the LLM saying that, okay, fine, give some suggestion for this particular quer One is the LLM, and one is the embeddings. Hmm. Yes, yes, and plus storage. Vector database storage as well. And plus, if youre hosting it, then for hosting, again, charge. Nothing is coming as free, nothing at all. So, see, the resumer system, you must have seen Resume AI, right, that we have built. So, whenever youre trying to upload your resume, we are calling LLMs in the backend. No, no, no, no, no. Facebook? Facebook, Facebook, AI, similarity search, you just install it. Its an open source database. You can install it. But if I go with using some kind of, like, directly we are not using another company, we are not using directly that OpenAI, we are hosted somewhere, what we are doing that, either we are going with it. We have to, we have to no, not automatically, so no such system is available as of now. Not automatically, but you have to do the mapping, that, okay, fine, this is my drive. Again, inside Amazon Bedrock and all those other services, they are giving you an inbuilt model. But charges are very high, literally. See, wherever they are making your life easy, you are going to pay more. So, every 6 months, I have to compile that, I have to get the embedding. So, suppose I created till So, the suggestion would be from you that, okay, till January, I did the compile all the data. After the January, then again, I have to recompile the data and embed all those models. Yeah, generally, generally, we try to schedule it, so run the crown job, maybe use some scheduler, like an airflow or something, right? There are, like, hundreds of schedulers which are available. No, no, because once the data is available in the vector, then easily I can do that, like, uh prompts, or they can we can send a message to that to get the data, right? Yeah, yeah, yeah, yeah. Okay, one more thing. As Im working as a, uh, Selenium automation, uh, site, so is Gen AI will help in that, uh, to give more advantage on that, uh. Obviously, a lot, because, uh like, Jennai can do a better automation as compared to Selenium, as per my knowledge. From cybersecurity do is, from blockchain, lets do it. I mean, you know, that will be endless journey. Apcos screenshot kamai? Okay, in between, so Arman, Naresh, Ranjit Udayh, anyone? This is said Esme Actually, Abhiliva Jaina Nabuse. Juma app download karke. Aja thi ka, ishu ke aarai aapat data ka issue arawah hai aapar embedding mein data. Hmm, hmm. Python kaversan 3.13 hai. Not quite near. Acha 3.11 hai, 3.1 triggers a base, huh? To search this environment may surah karne keba jo code dik hai barbar usi jaike karna praga, right? Toh agar mahi environment sad under rang kariga jolikhai, right? My name is Rhanjo Kumar. My name is Rhanjo Kumar, but more numeric value available, eh? 3 computer code text so many ajay aega. Wait. Just wait for a couple of more classes. Wo data hai. Ko sentence, basically. Sentence. I said, sentence the gap position and auscalicular exercise. Right. Ap usko hum convert ki hain, numerical representation, majo aapko data mild numerical wala vector. Okay? Usweptak length hai. Hai. Covid 2D hua, 3D hua? I, na? Take care. Mere hai. Basically. Number of text agar thas jar hai, or model output dera aapko e kajar. Pleasure. They basically will model the output, how to model ka uponk length hot and length of output hota, right? To move model ka wo output hai. But again, Apka sentence, ap jobhi sentenced daloge, burap kitaab dal doskandar, us ek unit kelee, unahi lendrakkega. Embedding size din hai ka. So, it will try to maintain that. Hmm. That doesnt depend upon me, actually, that depends upon the model inferencing. So, lets suppose my model understands, my model has been trained on a multilingual data, right? For example, ChatGPT. So, obviously, its a multilingual model. Lets see, by default, lets suppose my model has been trained only on English, and Im trying to pass something in Hindi. Which has been trained on similar data. So that it will be able to understand the syntactic semantic, grammatical, each and everything, right? Right, I can use a TF IDF, no need to train the model, no need to use a transformer. But again, we know that that TF IDF never understands the semantic syntactic, right? It never understands the mathematical understanding, it just understands the frequency of occurrences. Aapko sa option hai. Arman, you have a question? How there? Arman, yeah, Arman, please go ahead. One more thing, a previous follow-up session that you just explained to regarding the vector spaces. Right? So it should be available into numeric-to-numeric. So, query, put it into the embedding models. No, not at all. So, yeah, you will be able to get a more space, but it depends upon a training of the model as well, that which model you are using, and what is, uh, you know the total, like, data which is, uh, like, been used to train that particular model. It depends more on that side, less on higher dimension. Yes, dimension plays a role, so if Im using more dimension, means Im trying to. In that way, like, how we train how we practice ourselves, the more on the particular tech, then we get familiar with that. In that particular way we can expect from the model also that the number of. But at times, weve trained the model. Then we can expect the particular output in the output. Like, you have asked me a question, that higher dimension will give me more accurate result in terms of similarity search. So instead of giving you the straight answer. Yeah? What to vector again, what to vector is the next step? So, some Rakeshi saying, what to vector. What to vector is, again, a small neural network, right? At least better than TF, IDF, and other old approaches, by the way. As you said, we can configure the model context lens as per our requirements, so You cant configure the model context length once model has been trained. You can do it. Uh, while training the model, while creating a model architecture, uh. Yeah, so you have a control to pass as a parameter with some databases. So, with FAISS, so they are giving you that. Uh, so with that, thank you so much, everyone. Take care, see you again, uh, tomorrow, same time, 9pm, sorry, 9am IST.",
+    "context": "",
+    "timestamp": "00:05:51.000",
+    "source": "instructional",
+    "quality_score": 0.6
+  },
+  {
+    "instruction": "when someone else is making the api, how the postman user will know which inputs to pass",
+    "response": "Good morning. So, guys, as I have already announced inside the group, that today I'm going to talk about API, basically. And not just in theory, so obviously. Uh, first of all, we'll try to discuss an API, a concept of API in theoretical term, and then we will try to.",
+    "context": "",
+    "timestamp": "01:25:47",
+    "source": "transcript_qa",
+    "quality_score": 0.7
+  }
+]
